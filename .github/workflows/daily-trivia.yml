@@ -1,0 +1,328 @@
+name: Generate Daily Trivia
+
+on:
+  schedule:
+    - cron: '0 0 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-trivia-generation
+  cancel-in-progress: false
+
+jobs:
+  generate-daily:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Generate and validate public/daily.json via OpenRouter
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+        run: |
+          set -euo pipefail
+
+          if [ -z "${OPENROUTER_API_KEY:-}" ]; then
+            echo "Error: OPENROUTER_API_KEY secret is missing or empty." >&2
+            exit 1
+          fi
+
+          TMP_DIR="$(mktemp -d)"
+          trap 'rm -rf "$TMP_DIR"' EXIT
+
+          TODAY="$(date -u +%Y-%m-%d)"
+          DATE_LABEL="$(LC_ALL=C date -u +'%b %-d')"
+
+          # 1. Gather the last 7 days of setup prompts/titles so jokes do not repeat
+          : > "$TMP_DIR/recent_setups_raw.txt"
+
+          if [ -f public/daily.json ] && jq empty public/daily.json 2>/dev/null; then
+            jq -r '
+              [
+                (.setups[]?.setup // empty),
+                (.archive[0:7][]?.setups[]?.setup // empty)
+              ]
+              | .[]
+            ' public/daily.json >> "$TMP_DIR/recent_setups_raw.txt" || true
+          fi
+
+          if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
+            for sha in $(git log --since="7 days ago" --pretty=format:%H -- public/daily.json 2>/dev/null | head -n 7); do
+              git show "${sha}:public/daily.json" 2>/dev/null \
+                | jq -r '.setups[]?.setup // empty' >> "$TMP_DIR/recent_setups_raw.txt" 2>/dev/null || true
+            done
+          fi
+
+          RECENT_SETUPS="$(awk 'NF && !seen[$0]++' "$TMP_DIR/recent_setups_raw.txt" | head -n 28 | sed 's/^/- /')"
+          if [ -z "$RECENT_SETUPS" ]; then
+            RECENT_SETUPS="(none recorded yet)"
+          fi
+
+          echo "Collected recent setups to avoid repeating:"
+          printf '%s\n' "$RECENT_SETUPS"
+
+          # 2. Compute next issue number and rolling 7-day archive from existing public/daily.json
+          NEXT_ISSUE_NUM=1
+          EXISTING_ARCHIVE='[]'
+
+          if [ -f public/daily.json ] && jq empty public/daily.json 2>/dev/null; then
+            PREV_DATE="$(jq -r '.date // ""' public/daily.json)"
+            PREV_NUM="$(jq -r '.issueNumber // 0' public/daily.json)"
+
+            if [ "$PREV_DATE" = "$TODAY" ] && [ "$PREV_NUM" -gt 0 ] 2>/dev/null; then
+              NEXT_ISSUE_NUM="$PREV_NUM"
+              EXISTING_ARCHIVE="$(jq -c '(.archive // [])[0:7]' public/daily.json)"
+            else
+              NEXT_ISSUE_NUM=$(( PREV_NUM + 1 ))
+              EXISTING_ARCHIVE="$(jq -c '
+                (
+                  if (.date != null and (.setups | type == "array")) then
+                    [{
+                      date: .date,
+                      issueNumber: (.issueNumber // 1),
+                      dateLabel: (.dateLabel // .date),
+                      setups: .setups,
+                      poll: .poll
+                    }]
+                  else
+                    []
+                  end
+                ) + (.archive // [])
+                | map(select(.date != null and (.setups | type == "array")))
+                | unique_by(.date)
+                | sort_by(.date)
+                | reverse
+                | .[0:7]
+              ' public/daily.json)"
+            fi
+          fi
+
+          # 3. Build OpenRouter request payload cleanly via jq
+          SYSTEM_PROMPT='You write "Read Between the Lines", a dry, deadpan daily 3-minute observational subtext & word-play game plus 1 relatable daily poll (warm editorial minimalism, New Yorker / British understated humor, PG-13, zero slapstick or clichés). Respond ONLY with a valid JSON object matching the requested schema.'
+
+          USER_PROMPT="$(cat <<EOF
+          Generate today's edition for ${TODAY} (Issue #${NEXT_ISSUE_NUM}, "${DATE_LABEL}").
+
+          Return a single JSON object with this exact structure:
+          {
+            "setups": [
+              {
+                "id": "${TODAY}-s1",
+                "category": "CORPORATE SUBTEXT",
+                "setup": "A dry observational scenario, euphemism, or quoted everyday line",
+                "options": [
+                  "Option A (plausible literal misread or distractor)",
+                  "Option B (the true bone-dry subtext)",
+                  "Option C (distractor)",
+                  "Option D (distractor)"
+                ],
+                "answerIndex": 1,
+                "hint": "A subtle 1-sentence editorial nudge toward the subtext without naming the option letter",
+                "reaction": "A deadpan 1-sentence post-answer footnote"
+              }
+            ],
+            "poll": {
+              "id": "${TODAY}-poll",
+              "question": "One relatable, deadpan everyday social dilemma question",
+              "options": [
+                "Relatable choice 1",
+                "Relatable choice 2",
+                "Relatable choice 3",
+                "Relatable choice 4"
+              ],
+              "baseVotes": [340, 690, 245, 415],
+              "verdict": "One dry 1-sentence observation about how readers split"
+            }
+          }
+
+          Strict rules:
+          1. "setups" MUST have exact length 4 (IDs "${TODAY}-s1" through "${TODAY}-s4").
+          2. Each setup's "options" MUST have exact length 4 strings, and "answerIndex" (integer 0-3) should vary across the 4 setups.
+          3. Vary "category" across editorial tags like CORPORATE SUBTEXT, DEADPAN WORDPLAY, SOCIAL TRANSLATION, REAL ESTATE SUBTEXT, MENU LITERALISM, MODERN ETIQUETTE.
+          4. "poll.options" MUST have 3 or 4 strings (at least 3 items), and "poll.baseVotes" must have matching integer counts.
+          5. Do NOT repeat, paraphrase, or reuse premises from these setups used in the last 7 days:
+          ${RECENT_SETUPS}
+          EOF
+          )"
+
+          jq -n \
+            --arg sys "$SYSTEM_PROMPT" \
+            --arg usr "$USER_PROMPT" \
+            '{
+              model: "nvidia/nemotron-3.5-lightning:free",
+              plugins: [{ id: "response-healing" }],
+              response_format: { type: "json_object" },
+              temperature: 0.8,
+              max_tokens: 4096,
+              messages: [
+                { role: "system", content: $sys },
+                { role: "user", content: $usr }
+              ]
+            }' > "$TMP_DIR/request.json"
+
+          # 4. Call OpenRouter API (up to 3 attempts in case the free endpoint rate-limits briefly)
+          VALIDATED=false
+          for attempt in 1 2 3; do
+            echo "Calling OpenRouter (attempt ${attempt}/3)..."
+            HTTP_CODE="$(curl -sS --max-time 120 \
+              -w "%{http_code}" \
+              -o "$TMP_DIR/api_response.json" \
+              -X POST "https://openrouter.ai/api/v1/chat/completions" \
+              -H "Authorization: Bearer ${OPENROUTER_API_KEY}" \
+              -H "Content-Type: application/json" \
+              -H "X-Title: Read Between the Lines" \
+              -d @"$TMP_DIR/request.json" || echo "000")"
+
+            if [ "$HTTP_CODE" != "200" ]; then
+              echo "OpenRouter returned HTTP ${HTTP_CODE} on attempt ${attempt}." >&2
+              jq -c '.error // .' "$TMP_DIR/api_response.json" >&2 2>/dev/null || true
+              [ "$attempt" -lt 3 ] && sleep 5
+              continue
+            fi
+
+            RAW_CONTENT="$(jq -r '.choices[0].message.content // empty' "$TMP_DIR/api_response.json" 2>/dev/null || true)"
+            if [ -z "$RAW_CONTENT" ]; then
+              echo "Empty choices[0].message.content on attempt ${attempt}." >&2
+              [ "$attempt" -lt 3 ] && sleep 5
+              continue
+            fi
+
+            printf '%s\n' "$RAW_CONTENT" > "$TMP_DIR/model_raw.txt"
+            if jq empty "$TMP_DIR/model_raw.txt" 2>/dev/null; then
+              cp "$TMP_DIR/model_raw.txt" "$TMP_DIR/model.json"
+            else
+              sed -e 's/^```json[[:space:]]*//' -e 's/^```[[:space:]]*//' -e 's/[[:space:]]*```$//' \
+                "$TMP_DIR/model_raw.txt" > "$TMP_DIR/model.json"
+            fi
+
+            if ! jq empty "$TMP_DIR/model.json" 2>/dev/null; then
+              echo "Model output was not valid JSON on attempt ${attempt}." >&2
+              [ "$attempt" -lt 3 ] && sleep 5
+              continue
+            fi
+
+            # Validate full schema before assembling candidate file
+            if jq -e '
+              (type == "object") and
+              (.setups | type == "array" and length == 4) and
+              (.setups | all(
+                (type == "object") and
+                (.setup | type == "string" and (gsub("^\\s+|\\s+$"; "") | length >= 10)) and
+                (.options | type == "array" and length == 4 and all(type == "string" and (gsub("^\\s+|\\s+$"; "") | length > 0))) and
+                (.answerIndex | type == "number" and (. == 0 or . == 1 or . == 2 or . == 3)) and
+                (.hint | type == "string" and (gsub("^\\s+|\\s+$"; "") | length > 0)) and
+                (.reaction | type == "string" and (gsub("^\\s+|\\s+$"; "") | length > 0))
+              )) and
+              (.poll | type == "object") and
+              (.poll.question | type == "string" and (gsub("^\\s+|\\s+$"; "") | length >= 8)) and
+              (.poll.options | type == "array" and length >= 3 and all(type == "string" and (gsub("^\\s+|\\s+$"; "") | length > 0)))
+            ' "$TMP_DIR/model.json" >/dev/null 2>&1; then
+              VALIDATED=true
+              break
+            else
+              echo "Model JSON failed schema checks on attempt ${attempt}." >&2
+              [ "$attempt" -lt 3 ] && sleep 5
+            fi
+          done
+
+          if [ "$VALIDATED" != "true" ]; then
+            echo "Error: Failed to obtain valid daily puzzle JSON; leaving existing public/daily.json untouched." >&2
+            exit 1
+          fi
+
+          # 5. Assemble normalized candidate file without touching public/daily.json yet
+          jq \
+            --arg date "$TODAY" \
+            --arg dateLabel "$DATE_LABEL" \
+            --argjson issueNumber "$NEXT_ISSUE_NUM" \
+            --argjson archive "$EXISTING_ARCHIVE" \
+            '{
+              date: $date,
+              issueNumber: $issueNumber,
+              dateLabel: $dateLabel,
+              setups: (
+                .setups
+                | to_entries
+                | map(
+                    .key as $idx
+                    | .value
+                    | {
+                        id: ($date + "-s" + (($idx + 1) | tostring)),
+                        category: (if (.category | type == "string" and length > 0) then .category else "OBSERVATIONAL SUBTEXT" end),
+                        setup: .setup,
+                        options: .options,
+                        answerIndex: .answerIndex,
+                        hint: .hint,
+                        reaction: .reaction
+                      }
+                  )
+              ),
+              poll: {
+                id: ($date + "-poll"),
+                question: .poll.question,
+                options: .poll.options,
+                baseVotes: (
+                  if (.poll.baseVotes | type == "array" and length == (.poll.options | length) and all(type == "number" and . >= 0)) then
+                    (.poll.baseVotes | map(floor))
+                  else
+                    [range(0; (.poll.options | length)) | (260 + ((. * 173 + 97) % 420))]
+                  end
+                ),
+                verdict: (
+                  if (.poll.verdict | type == "string" and length > 0) then
+                    .poll.verdict
+                  else
+                    "The readership remains quietly divided along predictable defensive lines."
+                  end
+                )
+              },
+              archive: $archive
+            }' "$TMP_DIR/model.json" > "$TMP_DIR/candidate.json"
+
+          # Validate candidate prior to overwriting public/daily.json
+          jq empty "$TMP_DIR/candidate.json"
+          jq -e '(.setups | type == "array" and length == 4) and (.poll.options | type == "array" and length >= 3)' "$TMP_DIR/candidate.json" >/dev/null
+
+          # Back up existing public/daily.json, promote candidate, and run required jq checks on public/daily.json
+          if [ -f public/daily.json ]; then
+            cp public/daily.json "$TMP_DIR/backup_daily.json"
+          fi
+
+          cp "$TMP_DIR/candidate.json" public/daily.json
+
+          if ! (
+            jq empty public/daily.json &&
+            jq -e '(.setups | type == "array" and length == 4) and (.poll.options | type == "array" and length >= 3)' public/daily.json >/dev/null
+          ); then
+            echo "Error: Validation failed on public/daily.json; restoring previous file." >&2
+            if [ -f "$TMP_DIR/backup_daily.json" ]; then
+              cp "$TMP_DIR/backup_daily.json" public/daily.json
+            else
+              rm -f public/daily.json
+            fi
+            exit 1
+          fi
+
+          echo "Successfully generated and validated public/daily.json for ${TODAY} (Issue #${NEXT_ISSUE_NUM})."
+
+      - name: Commit and push if public/daily.json changed
+        run: |
+          set -euo pipefail
+
+          if [ -z "$(git status --porcelain -- public/daily.json)" ]; then
+            echo "public/daily.json is unchanged; skipping commit and push."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/daily.json
+          git commit -m "chore(daily): update daily.json for $(date -u +%Y-%m-%d)"
+          git push
