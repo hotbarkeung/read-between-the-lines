@@ -54,7 +54,7 @@ jobs:
             jq -r '
               [
                 (.setups[]?.setup // empty),
-                (.archive[0:7][]?.setups[]?.setup // empty)
+                ((.archive // [])[0:7][]?.setups[]?.setup // empty)
               ]
               | .[]
             ' public/daily.json >> "$TMP_DIR/recent_setups_raw.txt" || true
@@ -263,52 +263,64 @@ jobs:
             --arg dateLabel "$DATE_LABEL" \
             --argjson issueNumber "$NEXT_ISSUE_NUM" \
             --argjson archive "$EXISTING_ARCHIVE" \
-            '{
-              date: $date,
-              issueNumber: $issueNumber,
-              dateLabel: $dateLabel,
-              setups: (
-                .setups
-                | to_entries
-                | map(
-                    .key as $idx
-                    | .value
-                    | {
-                        id: ($date + "-s" + (($idx + 1) | tostring)),
-                        category: (if (.category | type == "string" and length > 0) then .category else "OBSERVATIONAL SUBTEXT" end),
-                        setup: .setup,
-                        options: .options,
-                        answerIndex: .answerIndex,
-                        hint: .hint,
-                        reaction: .reaction
-                      }
-                  )
-              ),
-              poll: {
-                id: ($date + "-poll"),
-                question: .poll.question,
-                options: .poll.options,
-                baseVotes: (
-                  if (.poll.baseVotes | type == "array" and length == (.poll.options | length) and all(type == "number" and . >= 0)) then
-                    (.poll.baseVotes | map(floor))
-                  else
-                    [range(0; (.poll.options | length)) | (260 + ((. * 173 + 97) % 420))]
-                  end
+            '. as $root
+            | ($root.poll.options | length) as $optLen
+            | {
+                date: $date,
+                issueNumber: $issueNumber,
+                dateLabel: $dateLabel,
+                setups: (
+                  $root.setups
+                  | to_entries
+                  | map(
+                      .key as $idx
+                      | .value as $item
+                      | {
+                          id: ($date + "-s" + (($idx + 1) | tostring)),
+                          category: (
+                            if (($item.category | type) == "string" and ($item.category | length) > 0) then
+                              $item.category
+                            else
+                              "OBSERVATIONAL SUBTEXT"
+                            end
+                          ),
+                          setup: $item.setup,
+                          options: $item.options,
+                          answerIndex: $item.answerIndex,
+                          hint: $item.hint,
+                          reaction: $item.reaction
+                        }
+                    )
                 ),
-                verdict: (
-                  if (.poll.verdict | type == "string" and length > 0) then
-                    .poll.verdict
-                  else
-                    "The readership remains quietly divided along predictable defensive lines."
-                  end
-                )
-              },
-              archive: $archive
-            }' "$TMP_DIR/model.json" > "$TMP_DIR/candidate.json"
+                poll: {
+                  id: ($date + "-poll"),
+                  question: $root.poll.question,
+                  options: $root.poll.options,
+                  baseVotes: (
+                    if (
+                      (($root.poll.baseVotes | type) == "array") and
+                      (($root.poll.baseVotes | length) == $optLen) and
+                      ($root.poll.baseVotes | all((type == "number") and (. >= 0)))
+                    ) then
+                      ($root.poll.baseVotes | map(floor))
+                    else
+                      [range(0; $optLen) | (260 + ((. * 173 + 97) % 420))]
+                    end
+                  ),
+                  verdict: (
+                    if (($root.poll.verdict | type) == "string" and ($root.poll.verdict | length) > 0) then
+                      $root.poll.verdict
+                    else
+                      "The readership remains quietly divided along predictable defensive lines."
+                    end
+                  )
+                },
+                archive: $archive
+              }' "$TMP_DIR/model.json" > "$TMP_DIR/candidate.json"
 
           # Validate candidate prior to overwriting public/daily.json
           jq empty "$TMP_DIR/candidate.json"
-          jq -e '(.setups | type == "array" and length == 4) and (.poll.options | type == "array" and length >= 3)' "$TMP_DIR/candidate.json" >/dev/null
+          jq -e '((.setups | type) == "array" and (.setups | length) == 4) and ((.poll.options | type) == "array" and (.poll.options | length) >= 3)' "$TMP_DIR/candidate.json" >/dev/null
 
           # Back up existing public/daily.json, promote candidate, and run required jq checks on public/daily.json
           if [ -f public/daily.json ]; then
@@ -319,7 +331,7 @@ jobs:
 
           if ! (
             jq empty public/daily.json &&
-            jq -e '(.setups | type == "array" and length == 4) and (.poll.options | type == "array" and length >= 3)' public/daily.json >/dev/null
+            jq -e '((.setups | type) == "array" and (.setups | length) == 4) and ((.poll.options | type) == "array" and (.poll.options | length) >= 3)' public/daily.json >/dev/null
           ); then
             echo "::error::Validation failed on public/daily.json; restoring previous file."
             if [ -f "$TMP_DIR/backup_daily.json" ]; then
