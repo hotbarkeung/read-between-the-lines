@@ -6,71 +6,76 @@
     {
       "id": "2026-12-19-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "“No rush on this at all—whenever you get a quiet five minutes before Thursday morning.”",
+      "setup": "An email from HR announces a mandatory 'team-building retreat' next quarter.",
       "options": [
-        "Take the rest of the week to reflect deeply on quality.",
-        "It was already late twenty minutes ago and I am refreshing my inbox.",
-        "This task genuinely takes under three hundred seconds.",
-        "Thursday afternoon is also completely fine."
+        "A voluntary weekend getaway to foster organic bonding",
+        "B mandatory off-site for compliance metrics review",
+        "C an optional lunch-and-learn session",
+        "D a casual Friday dress-down event"
       ],
       "answerIndex": 1,
-      "hint": "Count how many hard deadlines are disguised inside the phrase 'no rush.'",
-      "reaction": "In workplace physics, 'no rush' and a specific weekday morning cannot occupy the same sentence peacefully."
+      "hint": "The memo usually arrives the same week as the budget freeze.",
+      "reaction": "Everyone smiles politely while checking their calendars for conflicts."
     },
     {
       "id": "2026-12-19-s2",
       "category": "DEADPAN WORDPLAY",
-      "setup": "A boutique hotel describes your room as featuring “intimate heritage proportions and lively courtyard acoustics.”",
+      "setup": "A GPS recalculating route announces \"In 500 feet, make a legal U-turn.\"",
       "options": [
-        "A historic corner suite overlooking a private string quartet.",
-        "Your suitcase only opens on the bed, directly above a 5 a.m. bottle alley.",
-        "Original 19th-century oil paintings in a soundproofed garden wing.",
-        "Complimentary espresso served on a wrap-around terrace."
+        "A the driver has missed the exit and must reverse",
+        "B the driver is approaching a one-way street the wrong way",
+        "C the driver is being instructed to perform a three-point turn",
+        "D the driver is being warned about upcoming construction"
       ],
-      "answerIndex": 1,
-      "hint": "Translate 'intimate proportions' into square footage and 'lively acoustics' into glass recycling.",
-      "reaction": "Hospitality copywriting remains the noble art of charging extra for structural claustrophobia."
+      "answerIndex": 0,
+      "hint": "The most literal interpretation is rarely the intended one.",
+      "reaction": "The voice returns to calm monotony the moment the turn is complete."
     },
     {
       "id": "2026-12-19-s3",
       "category": "SOCIAL TRANSLATION",
-      "setup": "At 9:14 p.m., your host slaps both knees simultaneously, exhales “Welp,” and gazes mildly toward the coat rack.",
+      "setup": "A text message reads: \"I'm fine, don't worry about me.\"",
       "options": [
-        "They are warming up before uncorking a second bottle of wine.",
-        "They would love forty-five more minutes on municipal zoning.",
-        "Collect your jacket within ninety seconds and vacate the premises.",
-        "They suddenly remembered an inspiring childhood memory."
+        "A the sender is actually fine and reassuring the recipient",
+        "B the sender is silently panicking and seeking intervention",
+        "C the sender is about to log off for the night",
+        "D the sender is ordering takeout for one"
       ],
-      "answerIndex": 2,
-      "hint": "In polite domestic law, a synchronized double knee-slap carries the force of an eviction notice.",
-      "reaction": "Anthropologists confirm 'Welp' is the gentlest legal method of turning off the porch light while guests are still indoors."
+      "answerIndex": 1,
+      "hint": "Punctuation and capitalization rarely lie in digital distress.",
+      "reaction": "The recipient usually assumes the best and says nothing further."
     },
     {
       "id": "2026-12-19-s4",
-      "category": "MODERN LITERALISM",
-      "setup": "The self-checkout register chirps “Unexpected item in the bagging area” half a second after telling you to bag your item.",
+      "category": "MENU LITERALISM",
+      "setup": "A brunch menu lists \"Free-Range Eggs: Laid This Morning.\"",
       "options": [
-        "The scale is marveling at your bold seasonal produce selection.",
-        "The machine ordered you to place it there and is now shocked you obeyed.",
-        "You accidentally scanned an invisible heirloom tomato.",
-        "A nearby attendant is thrilled to sprint over and congratulate you."
+        "A the chef personally collects eggs at dawn for each order",
+        "B the eggs are from a local farm and very fresh",
+        "C the eggs are guaranteed to be organic and hormone-free",
+        "D the eggs are sourced from a neighboring coop"
       ],
       "answerIndex": 1,
-      "hint": "Consider who specifically instructed you to use the bagging area two seconds earlier.",
-      "reaction": "Nothing builds weekday resilience quite like being publicly accused of theft by a scale with short-term amnesia."
+      "hint": "The phrasing implies a level of freshness most diners do not expect.",
+      "reaction": "The yolk holds its shape a fraction of a second longer than usual."
     }
   ],
   "poll": {
     "id": "2026-12-19-poll",
-    "question": "Someone you vaguely know waves from 45 feet down a long corridor. What is your tactical move?",
+    "question": "When a meeting runs over its scheduled end time, you:",
     "options": [
-      "Wave back immediately, then endure 9 seconds of silent closing distance",
-      "Inspect an urgent imaginary text until roughly 7 feet out",
-      "Glance behind yourself to verify they meant someone more popular",
-      "Deliver one solemn lighthouse nod and accelerate slightly"
+      " Politely wrap up the discussion regardless of topic completion",
+      " Wait silently, hoping the speaker concludes soon",
+      " Check your watch and subtly prepare to leave",
+      " Suggest a follow-up email to continue the conversation"
     ],
-    "baseVotes": [384, 742, 219, 455],
-    "verdict": "Tactical phone acting remains civilization's primary defense against sustained corridor eye contact."
+    "baseVotes": [
+      410,
+      280,
+      195,
+      315
+    ],
+    "verdict": "The room divided between those who value efficiency and those who value politeness."
   },
   "archive": [
     {
@@ -144,7 +149,12 @@
           "Hit 'No Tip' cleanly while staring straight at the pastry case",
           "Swear off hydration outside the home forever"
         ],
-        "baseVotes": [685, 310, 440, 265],
+        "baseVotes": [
+          685,
+          310,
+          440,
+          265
+        ],
         "verdict": "Swivel-screen guilt continues to outperform willpower across metropolitan coffee counters."
       }
     },
@@ -219,7 +229,12 @@
           "21 to 75 — load-bearing emotional research",
           "The tab counter turned into a ':D' or infinity symbol months ago"
         ],
-        "baseVotes": [190, 480, 620, 410],
+        "baseVotes": [
+          190,
+          480,
+          620,
+          410
+        ],
         "verdict": "Most open tabs are unpaid memorials to hobbies we intended to adopt three Tuesdays ago."
       }
     }
