@@ -1,83 +1,163 @@
 {
-  "date": "2026-12-20",
-  "issueNumber": 43,
-  "dateLabel": "Dec 20",
+  "date": "2026-12-21",
+  "issueNumber": 44,
+  "dateLabel": "Dec 21",
   "setups": [
     {
-      "id": "2026-12-20-s1",
+      "id": "2026-12-21-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "An all-hands meeting concludes with the CEO saying, \"We're all in this together, folks.\"",
+      "setup": "A manager tells a subordinate their presentation was \"insightful\" while checking their smartwatch during the Q&A.",
       "options": [
-        "A genuine expression of collective solidarity and shared purpose",
-        "A polite reminder to maintain composure during upcoming layoffs",
-        "An invitation to participate in the company's new wellness initiative",
-        "A request for volunteers for the holiday charity drive"
+        "The manager found the data particularly compelling and wants to discuss follow-up actions.",
+        "The manager is being polite but is already mentally checked out and thinking about lunch.",
+        "The manager is waiting for the subordinate to finish so they can present their own ideas.",
+        "The manager is taking notes on how to improve the presentation for next time."
       ],
       "answerIndex": 1,
-      "hint": "The phrase often precedes unwelcome news delivered with a smile",
-      "reaction": "A familiar euphemism that softens the blow of bad tidings"
+      "hint": "The speaker's body language betrays their true level of engagement.",
+      "reaction": "A polite applause follows, but the clock on the wall says it's break time."
     },
     {
-      "id": "2026-12-20-s2",
+      "id": "2026-12-21-s2",
       "category": "DEADPAN WORDPLAY",
-      "setup": "A voicemail greeting states, \"You've reached the Johnsons. We're not in right now, so please leave a message.\"",
+      "setup": "A coffee shop sign reads \"Espresso Yourself,\" but the barista hands you a cup of decaf without comment.",
       "options": [
-        "A literal description of the household's current absence",
-        "A passive-aggressive hint that callers should hang up and text instead",
-        "An invitation to call back during business hours for faster service",
-        "A special announcement for holiday hours and availability"
+        "The shop is encouraging customers to express their creativity through latte art.",
+        "The shop is subtly hinting that you need more energy to finish your workday.",
+        "The shop is out of regular coffee and is humorously renaming the decaf option.",
+        "The shop is running a promotion for their new line of poetry journals."
       ],
-      "answerIndex": 1,
-      "hint": "The greeting subtly prioritizes written communication over phone tag",
-      "reaction": "A recorded message that speaks louder than the silence it leaves behind"
+      "answerIndex": 2,
+      "hint": "The discrepancy between the pun and the actual product is the source of the humor.",
+      "reaction": "You thank them and leave, wondering if you need the sleep more than the caffeine."
     },
     {
-      "id": "2026-12-20-s3",
+      "id": "2026-12-21-s3",
       "category": "SOCIAL TRANSLATION",
-      "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\"",
+      "setup": "A friend posts on social media: \"Living my best life! 🌴🍹\" while tagged at a laundromat.",
       "options": [
-        "A sincere regret and open-ended invitation for future plans",
-        "A polite brush-off that signals a desire to end the conversation",
-        "A genuine offer to reschedule once their calendar clears",
-        "A request to pick a specific date and time immediately"
+        "They are actually on a luxurious beach vacation and the tag is a mistake.",
+        "They are humorously juxtaposing luxury with the mundane reality of chores.",
+        "They are advertising a new laundromat with a tropical theme.",
+        "They are selling a timeshare for a vacation home they don't own."
       ],
       "answerIndex": 1,
-      "hint": "The question mark after 'another time' often masks finality",
-      "reaction": "A common social dance that leaves both parties uncertain"
+      "hint": "The humor lies in the contrast between the aspirational post and the actual location.",
+      "reaction": "The comments section fills with jokes about 'glamorous' spin cycles."
     },
     {
-      "id": "2026-12-20-s4",
+      "id": "2026-12-21-s4",
       "category": "REAL ESTATE SUBTEXT",
-      "setup": "A rental listing boasts \"Charming original details throughout!\"",
+      "setup": "A landlord advertises a studio apartment as \"Cozy, quaint, and full of character!\".",
       "options": [
-        "A celebration of well-preserved historic character and architecture",
-        "A euphemism for quirks the landlord prefers not to address directly",
-        "A guarantee of modern upgrades and contemporary finishes",
-        "A promise of recent renovations and move-in ready condition"
+        "The apartment is genuinely a beautiful example of minimalist design.",
+        "The apartment is small, but the landlord is optimistic about the natural light.",
+        "The apartment has seen better days, and 'character' is code for 'needs renovation'.",
+        "The apartment is zoned for home businesses and has great potential."
       ],
-      "answerIndex": 1,
-      "hint": "The exclamation point often masks compromises hidden in plain sight",
-      "reaction": "A charming description that rarely tells the whole story"
+      "answerIndex": 2,
+      "hint": "The word 'character' often masks the true condition of the space.",
+      "reaction": "You smile politely and wonder how you ever thought it was a good idea to live there."
     }
   ],
   "poll": {
-    "id": "2026-12-20-poll",
-    "question": "How do you respond when someone says \"Let's catch up soon\" without setting a date?",
+    "id": "2026-12-21-poll",
+    "question": "How do you react when someone says 'I'm fine' but sounds anything but?",
     "options": [
-      "Send a specific date and time suggestion immediately",
-      "Reply with enthusiasm and wait for them to propose something",
-      "Assume it was polite conversation and move on",
-      "Gently ask when would work for them"
+      "Ask if they want to talk about it.",
+      "Give them space and check in later.",
+      "Make a joke to lighten the mood.",
+      "Assume they are okay and move on."
     ],
     "baseVotes": [
-      412,
-      685,
-      310,
-      298
+      410,
+      620,
+      185,
+      375
     ],
-    "verdict": "A split that mirrors our varying tolerance for social ambiguity"
+    "verdict": "The majority chose to give space, proving we all value a good exit strategy."
   },
   "archive": [
+    {
+      "date": "2026-12-20",
+      "issueNumber": 43,
+      "dateLabel": "Dec 20",
+      "setups": [
+        {
+          "id": "2026-12-20-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "An all-hands meeting concludes with the CEO saying, \"We're all in this together, folks.\"",
+          "options": [
+            "A genuine expression of collective solidarity and shared purpose",
+            "A polite reminder to maintain composure during upcoming layoffs",
+            "An invitation to participate in the company's new wellness initiative",
+            "A request for volunteers for the holiday charity drive"
+          ],
+          "answerIndex": 1,
+          "hint": "The phrase often precedes unwelcome news delivered with a smile",
+          "reaction": "A familiar euphemism that softens the blow of bad tidings"
+        },
+        {
+          "id": "2026-12-20-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A voicemail greeting states, \"You've reached the Johnsons. We're not in right now, so please leave a message.\"",
+          "options": [
+            "A literal description of the household's current absence",
+            "A passive-aggressive hint that callers should hang up and text instead",
+            "An invitation to call back during business hours for faster service",
+            "A special announcement for holiday hours and availability"
+          ],
+          "answerIndex": 1,
+          "hint": "The greeting subtly prioritizes written communication over phone tag",
+          "reaction": "A recorded message that speaks louder than the silence it leaves behind"
+        },
+        {
+          "id": "2026-12-20-s3",
+          "category": "SOCIAL TRANSLATION",
+          "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\"",
+          "options": [
+            "A sincere regret and open-ended invitation for future plans",
+            "A polite brush-off that signals a desire to end the conversation",
+            "A genuine offer to reschedule once their calendar clears",
+            "A request to pick a specific date and time immediately"
+          ],
+          "answerIndex": 1,
+          "hint": "The question mark after 'another time' often masks finality",
+          "reaction": "A common social dance that leaves both parties uncertain"
+        },
+        {
+          "id": "2026-12-20-s4",
+          "category": "REAL ESTATE SUBTEXT",
+          "setup": "A rental listing boasts \"Charming original details throughout!\"",
+          "options": [
+            "A celebration of well-preserved historic character and architecture",
+            "A euphemism for quirks the landlord prefers not to address directly",
+            "A guarantee of modern upgrades and contemporary finishes",
+            "A promise of recent renovations and move-in ready condition"
+          ],
+          "answerIndex": 1,
+          "hint": "The exclamation point often masks compromises hidden in plain sight",
+          "reaction": "A charming description that rarely tells the whole story"
+        }
+      ],
+      "poll": {
+        "id": "2026-12-20-poll",
+        "question": "How do you respond when someone says \"Let's catch up soon\" without setting a date?",
+        "options": [
+          "Send a specific date and time suggestion immediately",
+          "Reply with enthusiasm and wait for them to propose something",
+          "Assume it was polite conversation and move on",
+          "Gently ask when would work for them"
+        ],
+        "baseVotes": [
+          412,
+          685,
+          310,
+          298
+        ],
+        "verdict": "A split that mirrors our varying tolerance for social ambiguity"
+      }
+    },
     {
       "date": "2026-12-19",
       "issueNumber": 42,
