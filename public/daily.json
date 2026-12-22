@@ -1,83 +1,163 @@
 {
-  "date": "2026-12-21",
-  "issueNumber": 44,
-  "dateLabel": "Dec 21",
+  "date": "2026-12-22",
+  "issueNumber": 45,
+  "dateLabel": "Dec 22",
   "setups": [
     {
-      "id": "2026-12-21-s1",
+      "id": "2026-12-22-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "A manager tells a subordinate their presentation was \"insightful\" while checking their smartwatch during the Q&A.",
+      "setup": "A director says a film's rough cut is \"conceptually bold\" during a network notes session.",
       "options": [
-        "The manager found the data particularly compelling and wants to discuss follow-up actions.",
-        "The manager is being polite but is already mentally checked out and thinking about lunch.",
-        "The manager is waiting for the subordinate to finish so they can present their own ideas.",
-        "The manager is taking notes on how to improve the presentation for next time."
+        "The network exec actually wants to reshoot the entire third act.",
+        "The cut is daring and challenges conventional storytelling.",
+        "The director is being considered for an award.",
+        "The network wants to shorten the runtime for commercial reasons."
       ],
-      "answerIndex": 1,
-      "hint": "The speaker's body language betrays their true level of engagement.",
-      "reaction": "A polite applause follows, but the clock on the wall says it's break time."
+      "answerIndex": 0,
+      "hint": "The praise functions as a polite demand for major changes.",
+      "reaction": "A bold claim usually signals the opposite."
     },
     {
-      "id": "2026-12-21-s2",
+      "id": "2026-12-22-s2",
       "category": "DEADPAN WORDPLAY",
-      "setup": "A coffee shop sign reads \"Espresso Yourself,\" but the barista hands you a cup of decaf without comment.",
+      "setup": "A weather app predicts \"liquid sunshine\" for the afternoon commute.",
       "options": [
-        "The shop is encouraging customers to express their creativity through latte art.",
-        "The shop is subtly hinting that you need more energy to finish your workday.",
-        "The shop is out of regular coffee and is humorously renaming the decaf option.",
-        "The shop is running a promotion for their new line of poetry journals."
+        "A poetic way to describe a light drizzle.",
+        "The app is broken and displaying code.",
+        "A forecast of actual rain showers.",
+        "A new extreme sport involving water balloons."
       ],
       "answerIndex": 2,
-      "hint": "The discrepancy between the pun and the actual product is the source of the humor.",
-      "reaction": "You thank them and leave, wondering if you need the sleep more than the caffeine."
+      "hint": "Meteorologists rarely use culinary metaphors for drainage.",
+      "reaction": "The menu description is usually more honest."
     },
     {
-      "id": "2026-12-21-s3",
+      "id": "2026-12-22-s3",
       "category": "SOCIAL TRANSLATION",
-      "setup": "A friend posts on social media: \"Living my best life! 🌴🍹\" while tagged at a laundromat.",
+      "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
       "options": [
-        "They are actually on a luxurious beach vacation and the tag is a mistake.",
-        "They are humorously juxtaposing luxury with the mundane reality of chores.",
-        "They are advertising a new laundromat with a tropical theme.",
-        "They are selling a timeshare for a vacation home they don't own."
+        "They are secretly delighted by the meeting's outcome.",
+        "They are masking genuine distress with politeness.",
+        "They have solved the meeting's central problem.",
+        "They are ready to leave for the day."
       ],
       "answerIndex": 1,
-      "hint": "The humor lies in the contrast between the aspirational post and the actual location.",
-      "reaction": "The comments section fills with jokes about 'glamorous' spin cycles."
+      "hint": "The qualifier \"actually\" often precedes a correction of perception.",
+      "reaction": "Politeness is a frequent substitute for honesty."
     },
     {
-      "id": "2026-12-21-s4",
+      "id": "2026-12-22-s4",
       "category": "REAL ESTATE SUBTEXT",
-      "setup": "A landlord advertises a studio apartment as \"Cozy, quaint, and full of character!\".",
+      "setup": "A listing describes a bathroom as having \"updated fixtures and abundant natural light.\"",
       "options": [
-        "The apartment is genuinely a beautiful example of minimalist design.",
-        "The apartment is small, but the landlord is optimistic about the natural light.",
-        "The apartment has seen better days, and 'character' is code for 'needs renovation'.",
-        "The apartment is zoned for home businesses and has great potential."
+        "The bathroom is a modern spa sanctuary.",
+        "The fixtures are functional but dated, and the window faces a brick wall.",
+        "The property has won an architectural award.",
+        "The natural light is so abundant it powers the home."
       ],
-      "answerIndex": 2,
-      "hint": "The word 'character' often masks the true condition of the space.",
-      "reaction": "You smile politely and wonder how you ever thought it was a good idea to live there."
+      "answerIndex": 1,
+      "hint": "Abbreviated descriptions often omit the negatives.",
+      "reaction": "The fine print usually tells the real story."
     }
   ],
   "poll": {
-    "id": "2026-12-21-poll",
-    "question": "How do you react when someone says 'I'm fine' but sounds anything but?",
+    "id": "2026-12-22-poll",
+    "question": "How do you react when someone says \"I'm fine\" after you've clearly seen them stressed?",
     "options": [
-      "Ask if they want to talk about it.",
-      "Give them space and check in later.",
-      "Make a joke to lighten the mood.",
-      "Assume they are okay and move on."
+      "I believe them immediately.",
+      "I offer to help, assuming they'll say no.",
+      "I back off and give them space.",
+      "I make a mental note to check in later."
     ],
     "baseVotes": [
-      410,
-      620,
-      185,
-      375
+      280,
+      520,
+      310,
+      390
     ],
-    "verdict": "The majority chose to give space, proving we all value a good exit strategy."
+    "verdict": "The group splits between trusting the phrase and trusting their own eyes."
   },
   "archive": [
+    {
+      "date": "2026-12-21",
+      "issueNumber": 44,
+      "dateLabel": "Dec 21",
+      "setups": [
+        {
+          "id": "2026-12-21-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "A manager tells a subordinate their presentation was \"insightful\" while checking their smartwatch during the Q&A.",
+          "options": [
+            "The manager found the data particularly compelling and wants to discuss follow-up actions.",
+            "The manager is being polite but is already mentally checked out and thinking about lunch.",
+            "The manager is waiting for the subordinate to finish so they can present their own ideas.",
+            "The manager is taking notes on how to improve the presentation for next time."
+          ],
+          "answerIndex": 1,
+          "hint": "The speaker's body language betrays their true level of engagement.",
+          "reaction": "A polite applause follows, but the clock on the wall says it's break time."
+        },
+        {
+          "id": "2026-12-21-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A coffee shop sign reads \"Espresso Yourself,\" but the barista hands you a cup of decaf without comment.",
+          "options": [
+            "The shop is encouraging customers to express their creativity through latte art.",
+            "The shop is subtly hinting that you need more energy to finish your workday.",
+            "The shop is out of regular coffee and is humorously renaming the decaf option.",
+            "The shop is running a promotion for their new line of poetry journals."
+          ],
+          "answerIndex": 2,
+          "hint": "The discrepancy between the pun and the actual product is the source of the humor.",
+          "reaction": "You thank them and leave, wondering if you need the sleep more than the caffeine."
+        },
+        {
+          "id": "2026-12-21-s3",
+          "category": "SOCIAL TRANSLATION",
+          "setup": "A friend posts on social media: \"Living my best life! 🌴🍹\" while tagged at a laundromat.",
+          "options": [
+            "They are actually on a luxurious beach vacation and the tag is a mistake.",
+            "They are humorously juxtaposing luxury with the mundane reality of chores.",
+            "They are advertising a new laundromat with a tropical theme.",
+            "They are selling a timeshare for a vacation home they don't own."
+          ],
+          "answerIndex": 1,
+          "hint": "The humor lies in the contrast between the aspirational post and the actual location.",
+          "reaction": "The comments section fills with jokes about 'glamorous' spin cycles."
+        },
+        {
+          "id": "2026-12-21-s4",
+          "category": "REAL ESTATE SUBTEXT",
+          "setup": "A landlord advertises a studio apartment as \"Cozy, quaint, and full of character!\".",
+          "options": [
+            "The apartment is genuinely a beautiful example of minimalist design.",
+            "The apartment is small, but the landlord is optimistic about the natural light.",
+            "The apartment has seen better days, and 'character' is code for 'needs renovation'.",
+            "The apartment is zoned for home businesses and has great potential."
+          ],
+          "answerIndex": 2,
+          "hint": "The word 'character' often masks the true condition of the space.",
+          "reaction": "You smile politely and wonder how you ever thought it was a good idea to live there."
+        }
+      ],
+      "poll": {
+        "id": "2026-12-21-poll",
+        "question": "How do you react when someone says 'I'm fine' but sounds anything but?",
+        "options": [
+          "Ask if they want to talk about it.",
+          "Give them space and check in later.",
+          "Make a joke to lighten the mood.",
+          "Assume they are okay and move on."
+        ],
+        "baseVotes": [
+          410,
+          620,
+          185,
+          375
+        ],
+        "verdict": "The majority chose to give space, proving we all value a good exit strategy."
+      }
+    },
     {
       "date": "2026-12-20",
       "issueNumber": 43,
