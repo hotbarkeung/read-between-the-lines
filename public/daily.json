@@ -1,83 +1,163 @@
 {
-  "date": "2026-12-24",
-  "issueNumber": 47,
-  "dateLabel": "Dec 24",
+  "date": "2026-12-25",
+  "issueNumber": 48,
+  "dateLabel": "Dec 25",
   "setups": [
     {
-      "id": "2026-12-24-s1",
+      "id": "2026-12-25-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "A director says a film's rough cut is \"conceptually bold\" during a network notes session.",
+      "setup": "A CEO ends the holiday party speech by saying, \"Thank you all for making this year another record-breaking success.\"",
       "options": [
-        "The director is genuinely impressed by the avant-garde editing choices.",
-        "The network exec is demanding the film adhere to standard three-act structure and safe pacing.",
-        "The rough cut is actually a standard industry competency check.",
-        "The director is secretly pleased with the unconventional narrative structure."
+        "The company posted its highest annual profits to date.",
+        "The divisional bonuses are finally hitting target after a lean fiscal year.",
+        "The stock price barely budged despite market volatility.",
+        "The team survived another round of reorganization without quitting."
       ],
-      "answerIndex": 1,
-      "hint": "The praise masks a demand for conventional structure.",
-      "reaction": "A bold claim often signals a request for safer, familiar territory."
+      "answerIndex": 3,
+      "hint": "The real sentiment is often about endurance rather than celebration.",
+      "reaction": "A record-breaking year is usually defined by what wasn't broken."
     },
     {
-      "id": "2026-12-24-s2",
+      "id": "2026-12-25-s2",
       "category": "DEADPAN WORDPLAY",
-      "setup": "A weather app predicts \"liquid sunshine\" for the afternoon commute.",
+      "setup": "A family member opens a gift and says, \"I’ve had my eye on this for years,\" while clearly looking puzzled.",
       "options": [
-        "Meteorologists have finally mastered the art of poetic precipitation description.",
-        "The forecast actually calls for a steady, gentle rain shower.",
-        "An unusual meteorological phenomenon of rain falling from a clear sky is expected.",
-        "The app is advertising a new line of liquid sunblock products."
+        "They actually secretly wanted this exact item for a long time.",
+        "They are being politely gracious about an impersonal gift.",
+        "They are overwhelmed by the thoughtful presentation.",
+        "They are comparing it to a much more expensive model."
       ],
       "answerIndex": 1,
-      "hint": "A euphemism for an expected rain shower.",
-      "reaction": "Poetic forecasts often precede an umbrella requirement."
+      "hint": "The phrase is often a social convention rather than a literal claim.",
+      "reaction": "Eye contact and gratitude rarely align with actual desire."
     },
     {
-      "id": "2026-12-24-s3",
+      "id": "2026-12-25-s3",
       "category": "SOCIAL TRANSLATION",
-      "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
+      "setup": "A relative texts, \"Hope you’re having a wonderful time!\" from a different time zone while you’re struggling with festive preparations.",
       "options": [
-        "The friend is genuinely open to rescheduling and will propose three specific dates soon.",
-        "The friend is politely declining and does not intend to reschedule the engagement.",
-        "The friend is busy but will definitely text within the next 48 hours to fix a time.",
-        "The friend is testing to see if you will insist on making plans."
+        "They are genuinely excited for your celebration.",
+        "They are subtly reminding you to wrap up soon.",
+        "They are too far away to help with the logistics.",
+        "They are checking if you remembered their gift preferences."
       ],
-      "answerIndex": 1,
-      "hint": "The open-ended question often signals a polite exit.",
-      "reaction": "The ambiguity leaves the door slightly ajar, but locked."
+      "answerIndex": 2,
+      "hint": "The distance often correlates with the lack of practical involvement.",
+      "reaction": "Time zones make for convenient emotional distance."
     },
     {
-      "id": "2026-12-24-s4",
-      "category": "REAL ESTATE SUBTEXT",
-      "setup": "A rental listing describes a studio apartment as \"Cozy, quaint, and full of character.\"",
+      "id": "2026-12-25-s4",
+      "category": "MENU LITERALISM",
+      "setup": "A holiday menu lists \"Traditional Roasted Turkey with all the trimmings\" but the side dishes are all vegan.",
       "options": [
-        "The apartment is a spacious modern loft with high ceilings and premium finishes.",
-        "The apartment is small, potentially outdated, and lacks modern amenities.",
-        "The unit features unique architectural eccentricities and vintage charm.",
-        "The listing highlights a generous square footage and move-in ready condition."
+        "The main attraction has been replaced with a plant-based alternative.",
+        "The trimmings are secretly derived from mushroom extracts.",
+        "The description is accurate if you interpret \"trimmings\" as garnishes.",
+        "The kitchen is out of the traditional sides and improvising."
       ],
-      "answerIndex": 1,
-      "hint": "The descriptors often mask limited space and older infrastructure.",
-      "reaction": "Character is a polite stand-in for square footage."
+      "answerIndex": 3,
+      "hint": "The discrepancy is usually between the label and the reality.",
+      "reaction": "All the trimmings in the world don't change the main ingredient."
     }
   ],
   "poll": {
-    "id": "2026-12-24-poll",
-    "question": "How do you handle a holiday party invitation you’d rather decline?",
+    "id": "2026-12-25-poll",
+    "question": "How do you handle the annual office holiday gift exchange?",
     "options": [
-      " politely decline and offer an alternative date",
-      " politely decline without rescheduling",
-      " attend out of obligation",
-      " ghost the host"
+      "Participate eagerly and over-spend.",
+      "Participate minimally to avoid awkwardness.",
+      "Opt out completely to save time and money.",
+      "Organize a secret Santa to keep it fair."
     ],
     "baseVotes": [
-      410,
-      620,
-      380,
-      250
+      420,
+      580,
+      155,
+      345
     ],
-    "verdict": "A near-even split between polite refusal and pure obligation."
+    "verdict": "The majority chose minimal participation to navigate the social obligation."
   },
   "archive": [
+    {
+      "date": "2026-12-24",
+      "issueNumber": 47,
+      "dateLabel": "Dec 24",
+      "setups": [
+        {
+          "id": "2026-12-24-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "A director says a film's rough cut is \"conceptually bold\" during a network notes session.",
+          "options": [
+            "The director is genuinely impressed by the avant-garde editing choices.",
+            "The network exec is demanding the film adhere to standard three-act structure and safe pacing.",
+            "The rough cut is actually a standard industry competency check.",
+            "The director is secretly pleased with the unconventional narrative structure."
+          ],
+          "answerIndex": 1,
+          "hint": "The praise masks a demand for conventional structure.",
+          "reaction": "A bold claim often signals a request for safer, familiar territory."
+        },
+        {
+          "id": "2026-12-24-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A weather app predicts \"liquid sunshine\" for the afternoon commute.",
+          "options": [
+            "Meteorologists have finally mastered the art of poetic precipitation description.",
+            "The forecast actually calls for a steady, gentle rain shower.",
+            "An unusual meteorological phenomenon of rain falling from a clear sky is expected.",
+            "The app is advertising a new line of liquid sunblock products."
+          ],
+          "answerIndex": 1,
+          "hint": "A euphemism for an expected rain shower.",
+          "reaction": "Poetic forecasts often precede an umbrella requirement."
+        },
+        {
+          "id": "2026-12-24-s3",
+          "category": "SOCIAL TRANSLATION",
+          "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
+          "options": [
+            "The friend is genuinely open to rescheduling and will propose three specific dates soon.",
+            "The friend is politely declining and does not intend to reschedule the engagement.",
+            "The friend is busy but will definitely text within the next 48 hours to fix a time.",
+            "The friend is testing to see if you will insist on making plans."
+          ],
+          "answerIndex": 1,
+          "hint": "The open-ended question often signals a polite exit.",
+          "reaction": "The ambiguity leaves the door slightly ajar, but locked."
+        },
+        {
+          "id": "2026-12-24-s4",
+          "category": "REAL ESTATE SUBTEXT",
+          "setup": "A rental listing describes a studio apartment as \"Cozy, quaint, and full of character.\"",
+          "options": [
+            "The apartment is a spacious modern loft with high ceilings and premium finishes.",
+            "The apartment is small, potentially outdated, and lacks modern amenities.",
+            "The unit features unique architectural eccentricities and vintage charm.",
+            "The listing highlights a generous square footage and move-in ready condition."
+          ],
+          "answerIndex": 1,
+          "hint": "The descriptors often mask limited space and older infrastructure.",
+          "reaction": "Character is a polite stand-in for square footage."
+        }
+      ],
+      "poll": {
+        "id": "2026-12-24-poll",
+        "question": "How do you handle a holiday party invitation you’d rather decline?",
+        "options": [
+          " politely decline and offer an alternative date",
+          " politely decline without rescheduling",
+          " attend out of obligation",
+          " ghost the host"
+        ],
+        "baseVotes": [
+          410,
+          620,
+          380,
+          250
+        ],
+        "verdict": "A near-even split between polite refusal and pure obligation."
+      }
+    },
     {
       "date": "2026-12-23",
       "issueNumber": 46,
@@ -556,86 +636,6 @@
           265
         ],
         "verdict": "Swivel-screen guilt continues to outperform willpower across metropolitan coffee counters."
-      }
-    },
-    {
-      "date": "2026-12-17",
-      "issueNumber": 40,
-      "dateLabel": "Dec 17",
-      "setups": [
-        {
-          "id": "2026-12-17-s1",
-          "category": "REAL ESTATE WORDPLAY",
-          "setup": "Listing headline: “Sun-drenched artist’s micro-loft with bespoke ladder access to mezzanine sleeping nook.”",
-          "options": [
-            "A penthouse studio with skylight ceilings and private elevator.",
-            "A uninsulated pantry with no blinds where you climb to bed like a shiphand.",
-            "A two-bedroom brownstone near the botanical garden.",
-            "Includes dedicated studio space and freight parking."
-          ],
-          "answerIndex": 1,
-          "hint": "'Sun-drenched' means facing west with broken radiators; 'mezzanine nook' means a shelf with a mattress.",
-          "reaction": "If you cannot sit upright in bed without denting plaster, realtors legally call it 'European.'"
-        },
-        {
-          "id": "2026-12-17-s2",
-          "category": "CORPORATE SUBTEXT",
-          "setup": "“Thanks in advance for your flexibility as we navigate this exciting transition.”",
-          "options": [
-            "Everyone is receiving an extra Friday off this quarter.",
-            "You now own two departed coworkers' jobs for identical pay.",
-            "The office espresso machine was upgraded.",
-            "Your commute just got fifteen minutes shorter."
-          ],
-          "answerIndex": 1,
-          "hint": "'Thanks in advance' revokes your right to decline; 'exciting transition' means headcount evaporation.",
-          "reaction": "Corporate 'flexibility' exclusively bends in one direction, much like an airplane middle-seat armrest."
-        },
-        {
-          "id": "2026-12-17-s3",
-          "category": "MODERN ETIQUETTE",
-          "setup": "Someone sends a standalone Slack message that says only “hey” and then shows “is typing…” for four minutes.",
-          "options": [
-            "They are pasting a harmless cat photo.",
-            "Psychological warfare designed to spike your resting heart rate.",
-            "Their keyboard battery died mid-compliment.",
-            "They accidentally messaged the wrong timezone."
-          ],
-          "answerIndex": 1,
-          "hint": "Nobody needs two hundred and forty seconds to type good news.",
-          "reaction": "An orphaned 'hey' without context should be regulated under maritime distress law."
-        },
-        {
-          "id": "2026-12-17-s4",
-          "category": "DEADPAN LITERALISM",
-          "setup": "The recipe promises “15-Minute Weeknight Caramelized Onion Pasta.”",
-          "options": [
-            "Dinner will be plated and cooling by 6:15 p.m.",
-            "The author conducts onions on the surface of the sun and ignores dishwashing.",
-            "Raw onions spontaneously brown at the sight of olive oil.",
-            "Includes ten minutes of leisurely table setting."
-          ],
-          "answerIndex": 1,
-          "hint": "Ask any skillet on Earth what an onion actually looks like after only eight minutes.",
-          "reaction": "Food bloggers measure time in a parallel universe where garlic peels itself and water boils on command."
-        }
-      ],
-      "poll": {
-        "id": "2026-12-17-poll",
-        "question": "How many open browser tabs are you quietly keeping alive 'just in case' right now?",
-        "options": [
-          "1 to 5 — austere, monastic digital discipline",
-          "6 to 20 — functional denial",
-          "21 to 75 — load-bearing emotional research",
-          "The tab counter turned into a ':D' or infinity symbol months ago"
-        ],
-        "baseVotes": [
-          190,
-          480,
-          620,
-          410
-        ],
-        "verdict": "Most open tabs are unpaid memorials to hobbies we intended to adopt three Tuesdays ago."
       }
     }
   ]
