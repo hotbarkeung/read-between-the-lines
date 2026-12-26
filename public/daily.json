@@ -1,83 +1,163 @@
 {
-  "date": "2026-12-25",
-  "issueNumber": 48,
-  "dateLabel": "Dec 25",
+  "date": "2026-12-26",
+  "issueNumber": 49,
+  "dateLabel": "Dec 26",
   "setups": [
     {
-      "id": "2026-12-25-s1",
+      "id": "2026-12-26-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "A CEO ends the holiday party speech by saying, \"Thank you all for making this year another record-breaking success.\"",
+      "setup": "A manager tells a subordinate their quarterly report is \"ambitious\" during a performance review.",
       "options": [
-        "The company posted its highest annual profits to date.",
-        "The divisional bonuses are finally hitting target after a lean fiscal year.",
-        "The stock price barely budged despite market volatility.",
-        "The team survived another round of reorganization without quitting."
-      ],
-      "answerIndex": 3,
-      "hint": "The real sentiment is often about endurance rather than celebration.",
-      "reaction": "A record-breaking year is usually defined by what wasn't broken."
-    },
-    {
-      "id": "2026-12-25-s2",
-      "category": "DEADPAN WORDPLAY",
-      "setup": "A family member opens a gift and says, \"I’ve had my eye on this for years,\" while clearly looking puzzled.",
-      "options": [
-        "They actually secretly wanted this exact item for a long time.",
-        "They are being politely gracious about an impersonal gift.",
-        "They are overwhelmed by the thoughtful presentation.",
-        "They are comparing it to a much more expensive model."
+        "Option A (plausible literal misread or distractor)",
+        "Option B (the true bone-dry subtext)",
+        "Option C (distractor)",
+        "Option D (distractor)"
       ],
       "answerIndex": 1,
-      "hint": "The phrase is often a social convention rather than a literal claim.",
-      "reaction": "Eye contact and gratitude rarely align with actual desire."
+      "hint": "The praise comes with a subtle implication about resource constraints.",
+      "reaction": "It is a compliment wrapped in a spreadsheet."
     },
     {
-      "id": "2026-12-25-s3",
-      "category": "SOCIAL TRANSLATION",
-      "setup": "A relative texts, \"Hope you’re having a wonderful time!\" from a different time zone while you’re struggling with festive preparations.",
+      "id": "2026-12-26-s2",
+      "category": "DEADPAN WORDPLAY",
+      "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
       "options": [
-        "They are genuinely excited for your celebration.",
-        "They are subtly reminding you to wrap up soon.",
-        "They are too far away to help with the logistics.",
-        "They are checking if you remembered their gift preferences."
+        "Option A (plausible literal misread or distractor)",
+        "Option B (the true bone-dry subtext)",
+        "Option C (distractor)",
+        "Option D (distractor)"
       ],
       "answerIndex": 2,
-      "hint": "The distance often correlates with the lack of practical involvement.",
-      "reaction": "Time zones make for convenient emotional distance."
+      "hint": "The adverb does not actually signal an improvement in their state.",
+      "reaction": "The adverb is working overtime."
     },
     {
-      "id": "2026-12-25-s4",
-      "category": "MENU LITERALISM",
-      "setup": "A holiday menu lists \"Traditional Roasted Turkey with all the trimmings\" but the side dishes are all vegan.",
+      "id": "2026-12-26-s3",
+      "category": "REAL ESTATE SUBTEXT",
+      "setup": "A rental listing describes a studio apartment as \"Cozy, quaint, and full of character.\"",
       "options": [
-        "The main attraction has been replaced with a plant-based alternative.",
-        "The trimmings are secretly derived from mushroom extracts.",
-        "The description is accurate if you interpret \"trimmings\" as garnishes.",
-        "The kitchen is out of the traditional sides and improvising."
+        "Option A (plausible literal misread or distractor)",
+        "Option B (the true bone-dry subtext)",
+        "Option C (distractor)",
+        "Option D (distractor)"
+      ],
+      "answerIndex": 1,
+      "hint": "The adjectives serve as euphemisms for dimensions and wear.",
+      "reaction": "Character is often a euphemism for creaks."
+    },
+    {
+      "id": "2026-12-26-s4",
+      "category": "MENU LITERALISM",
+      "setup": "A café chalkboard announces \"Deconstructed Brioche Toast with Artisanal Dairy Reduction — Market Price.\"",
+      "options": [
+        "Option A (plausible literal misread or distractor)",
+        "Option B (the true bone-dry subtext)",
+        "Option C (distractor)",
+        "Option D (distractor)"
       ],
       "answerIndex": 3,
-      "hint": "The discrepancy is usually between the label and the reality.",
-      "reaction": "All the trimmings in the world don't change the main ingredient."
+      "hint": "The description promises more than the plate delivers.",
+      "reaction": "The toast is merely rearranged."
     }
   ],
   "poll": {
-    "id": "2026-12-25-poll",
-    "question": "How do you handle the annual office holiday gift exchange?",
+    "id": "2026-12-26-poll",
+    "question": "How do you handle receiving a gift you already own?",
     "options": [
-      "Participate eagerly and over-spend.",
-      "Participate minimally to avoid awkwardness.",
-      "Opt out completely to save time and money.",
-      "Organize a secret Santa to keep it fair."
+      "Pretend it's a surprise and smile.",
+      "Politely mention you already have one.",
+      "Exchange it immediately without opening.",
+      "Regift it when the giver isn't looking."
     ],
     "baseVotes": [
-      420,
-      580,
+      410,
+      280,
       155,
-      345
+      355
     ],
-    "verdict": "The majority chose minimal participation to navigate the social obligation."
+    "verdict": "The crowd chose the polite deflection over honesty."
   },
   "archive": [
+    {
+      "date": "2026-12-25",
+      "issueNumber": 48,
+      "dateLabel": "Dec 25",
+      "setups": [
+        {
+          "id": "2026-12-25-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "A CEO ends the holiday party speech by saying, \"Thank you all for making this year another record-breaking success.\"",
+          "options": [
+            "The company posted its highest annual profits to date.",
+            "The divisional bonuses are finally hitting target after a lean fiscal year.",
+            "The stock price barely budged despite market volatility.",
+            "The team survived another round of reorganization without quitting."
+          ],
+          "answerIndex": 3,
+          "hint": "The real sentiment is often about endurance rather than celebration.",
+          "reaction": "A record-breaking year is usually defined by what wasn't broken."
+        },
+        {
+          "id": "2026-12-25-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A family member opens a gift and says, \"I’ve had my eye on this for years,\" while clearly looking puzzled.",
+          "options": [
+            "They actually secretly wanted this exact item for a long time.",
+            "They are being politely gracious about an impersonal gift.",
+            "They are overwhelmed by the thoughtful presentation.",
+            "They are comparing it to a much more expensive model."
+          ],
+          "answerIndex": 1,
+          "hint": "The phrase is often a social convention rather than a literal claim.",
+          "reaction": "Eye contact and gratitude rarely align with actual desire."
+        },
+        {
+          "id": "2026-12-25-s3",
+          "category": "SOCIAL TRANSLATION",
+          "setup": "A relative texts, \"Hope you’re having a wonderful time!\" from a different time zone while you’re struggling with festive preparations.",
+          "options": [
+            "They are genuinely excited for your celebration.",
+            "They are subtly reminding you to wrap up soon.",
+            "They are too far away to help with the logistics.",
+            "They are checking if you remembered their gift preferences."
+          ],
+          "answerIndex": 2,
+          "hint": "The distance often correlates with the lack of practical involvement.",
+          "reaction": "Time zones make for convenient emotional distance."
+        },
+        {
+          "id": "2026-12-25-s4",
+          "category": "MENU LITERALISM",
+          "setup": "A holiday menu lists \"Traditional Roasted Turkey with all the trimmings\" but the side dishes are all vegan.",
+          "options": [
+            "The main attraction has been replaced with a plant-based alternative.",
+            "The trimmings are secretly derived from mushroom extracts.",
+            "The description is accurate if you interpret \"trimmings\" as garnishes.",
+            "The kitchen is out of the traditional sides and improvising."
+          ],
+          "answerIndex": 3,
+          "hint": "The discrepancy is usually between the label and the reality.",
+          "reaction": "All the trimmings in the world don't change the main ingredient."
+        }
+      ],
+      "poll": {
+        "id": "2026-12-25-poll",
+        "question": "How do you handle the annual office holiday gift exchange?",
+        "options": [
+          "Participate eagerly and over-spend.",
+          "Participate minimally to avoid awkwardness.",
+          "Opt out completely to save time and money.",
+          "Organize a secret Santa to keep it fair."
+        ],
+        "baseVotes": [
+          420,
+          580,
+          155,
+          345
+        ],
+        "verdict": "The majority chose minimal participation to navigate the social obligation."
+      }
+    },
     {
       "date": "2026-12-24",
       "issueNumber": 47,
@@ -556,86 +636,6 @@
           315
         ],
         "verdict": "The room divided between those who value efficiency and those who value politeness."
-      }
-    },
-    {
-      "date": "2026-12-18",
-      "issueNumber": 41,
-      "dateLabel": "Dec 18",
-      "setups": [
-        {
-          "id": "2026-12-18-s1",
-          "category": "CORPORATE SUBTEXT",
-          "setup": "“I’d love to challenge our assumptions here and keep this super high-level.”",
-          "options": [
-            "I read every footnote of your forty-page specification.",
-            "I did not open the attachment before joining this call.",
-            "Let us review the raw spreadsheet formulas row by row.",
-            "Your budget was approved ten minutes ago."
-          ],
-          "answerIndex": 1,
-          "hint": "Notice how 'high-level' conveniently hovers above every detail inside the unread PDF.",
-          "reaction": "'Strategic altitude' remains the cleanest executive synonym for skimming the subject line in the elevator."
-        },
-        {
-          "id": "2026-12-18-s2",
-          "category": "MENU SUBTEXT",
-          "setup": "A café chalkboard announces “Deconstructed Brioche Toast with Artisanal Dairy Reduction — Market Price.”",
-          "options": [
-            "A Michelin tasting course flown in from Lyon.",
-            "Unassembled bread and warm butter for nineteen dollars.",
-            "Complimentary sourdough refills for the table.",
-            "A family recipe unchanged since 1894."
-          ],
-          "answerIndex": 1,
-          "hint": "'Deconstructed' means the kitchen handed you the assembly labor at a markup.",
-          "reaction": "'Market price' on toast implies bread futures fluctuated violently since 8:30 a.m."
-        },
-        {
-          "id": "2026-12-18-s3",
-          "category": "DEADPAN WORDPLAY",
-          "setup": "A contractor squints at your bathroom tile, inhales through clenched teeth, and asks, “Who did this work originally?”",
-          "options": [
-            "They wish to nominate the previous installer for a design award.",
-            "Your invoice just doubled before a single wrench left the truck.",
-            "The repair requires one quick turn of an Allen key.",
-            "They are offering a neighborly discount out of sympathy."
-          ],
-          "answerIndex": 1,
-          "hint": "Every sharp intake of breath through a tradesperson's teeth adds roughly four hundred dollars.",
-          "reaction": "Even if they installed it themselves in 2019, they remain appalled by whoever did it."
-        },
-        {
-          "id": "2026-12-18-s4",
-          "category": "SOCIAL TRANSLATION",
-          "setup": "A friend replies “Haha totally, we HAVE to catch up soon!!” without naming a month, week, or hemisphere.",
-          "options": [
-            "Clear your Saturday evening immediately.",
-            "See you accidentally in a pharmacy aisle in 2028.",
-            "They are currently booking a table for two.",
-            "Expect a calendar invite before noon."
-          ],
-          "answerIndex": 1,
-          "hint": "Measure sincerity by the ratio of exclamation marks to actual calendar dates.",
-          "reaction": "'Soon' without a Tuesday attached is a gentle monument to theoretical friendship."
-        }
-      ],
-      "poll": {
-        "id": "2026-12-18-poll",
-        "question": "The barista spins the tablet around for a 22% tip after handing you an unopened canned sparkling water. You:",
-        "options": [
-          "Tap 20% in a fugue state of eye-contact cowardice",
-          "Tap 'Custom' with the focused guilt of a bank safecracker",
-          "Hit 'No Tip' cleanly while staring straight at the pastry case",
-          "Swear off hydration outside the home forever"
-        ],
-        "baseVotes": [
-          685,
-          310,
-          440,
-          265
-        ],
-        "verdict": "Swivel-screen guilt continues to outperform willpower across metropolitan coffee counters."
       }
     }
   ]
