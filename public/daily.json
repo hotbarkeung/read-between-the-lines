@@ -1,83 +1,163 @@
 {
-  "date": "2026-12-26",
-  "issueNumber": 49,
-  "dateLabel": "Dec 26",
+  "date": "2026-12-27",
+  "issueNumber": 50,
+  "dateLabel": "Dec 27",
   "setups": [
     {
-      "id": "2026-12-26-s1",
+      "id": "2026-12-27-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "A manager tells a subordinate their quarterly report is \"ambitious\" during a performance review.",
+      "setup": "A director tells a writer their script's pacing is \"organic\" during a table read.",
       "options": [
-        "Option A (plausible literal misread or distractor)",
-        "Option B (the true bone-dry subtext)",
-        "Option C (distractor)",
-        "Option D (distractor)"
+        "The scene flows naturally and builds tension seamlessly.",
+        "The dialogue stalls whenever the protagonist isn't on screen.",
+        "The writer nailed the act breaks but struggled with the third act.",
+        "The reading ran five minutes under the target runtime."
       ],
       "answerIndex": 1,
-      "hint": "The praise comes with a subtle implication about resource constraints.",
-      "reaction": "It is a compliment wrapped in a spreadsheet."
+      "hint": "The compliment masks a structural flaw that would usually trigger a rewrite.",
+      "reaction": "A polite applause that hides the note about scene trimming."
     },
     {
-      "id": "2026-12-26-s2",
+      "id": "2026-12-27-s2",
       "category": "DEADPAN WORDPLAY",
-      "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
+      "setup": "A GPS recalculating route announces \"In 500 feet, make a legal U-turn.\"",
       "options": [
-        "Option A (plausible literal misread or distractor)",
-        "Option B (the true bone-dry subtext)",
-        "Option C (distractor)",
-        "Option D (distractor)"
-      ],
-      "answerIndex": 2,
-      "hint": "The adverb does not actually signal an improvement in their state.",
-      "reaction": "The adverb is working overtime."
-    },
-    {
-      "id": "2026-12-26-s3",
-      "category": "REAL ESTATE SUBTEXT",
-      "setup": "A rental listing describes a studio apartment as \"Cozy, quaint, and full of character.\"",
-      "options": [
-        "Option A (plausible literal misread or distractor)",
-        "Option B (the true bone-dry subtext)",
-        "Option C (distractor)",
-        "Option D (distractor)"
-      ],
-      "answerIndex": 1,
-      "hint": "The adjectives serve as euphemisms for dimensions and wear.",
-      "reaction": "Character is often a euphemism for creaks."
-    },
-    {
-      "id": "2026-12-26-s4",
-      "category": "MENU LITERALISM",
-      "setup": "A café chalkboard announces \"Deconstructed Brioche Toast with Artisanal Dairy Reduction — Market Price.\"",
-      "options": [
-        "Option A (plausible literal misread or distractor)",
-        "Option B (the true bone-dry subtext)",
-        "Option C (distractor)",
-        "Option D (distractor)"
+        "The system suggests the most efficient route to the destination.",
+        "The voice politely requests a three-point turn at the next intersection.",
+        "The app detects heavy traffic and reroutes you around the block.",
+        "The software finally admits you missed the turn three exits ago."
       ],
       "answerIndex": 3,
-      "hint": "The description promises more than the plate delivers.",
-      "reaction": "The toast is merely rearranged."
+      "hint": "The phrasing implies a correction for a mistake already made.",
+      "reaction": "A sigh of resignation from the passenger seat."
+    },
+    {
+      "id": "2026-12-27-s3",
+      "category": "SOCIAL TRANSLATION",
+      "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
+      "options": [
+        "They are genuinely interested in rescheduling soon.",
+        "They have a standing commitment but left the door slightly ajar.",
+        "They forgot about the plans and are avoiding the guilt.",
+        "They hope you will forget the plans entirely."
+      ],
+      "answerIndex": 2,
+      "hint": "The ambiguity serves as a polite buffer against canceling directly.",
+      "reaction": "You find yourself checking your calendar for openings."
+    },
+    {
+      "id": "2026-12-27-s4",
+      "category": "REAL ESTATE SUBTEXT",
+      "setup": "A rental listing boasts \"Charming original details throughout!\"",
+      "options": [
+        "The unit features restored hardwood floors and crown molding.",
+        "The kitchen appliances are original to the 1970s build.",
+        "The bathroom has vintage fixtures that still function perfectly.",
+        "The landlord appreciates the architectural integrity of the building."
+      ],
+      "answerIndex": 1,
+      "hint": "The enthusiasm for originality often overlooks the age of the systems.",
+      "reaction": "A silent question about the wiring behind the walls."
     }
   ],
   "poll": {
-    "id": "2026-12-26-poll",
-    "question": "How do you handle receiving a gift you already own?",
+    "id": "2026-12-27-poll",
+    "question": "How do you handle a friend who cancels plans last-minute without offering a new date?",
     "options": [
-      "Pretend it's a surprise and smile.",
-      "Politely mention you already have one.",
-      "Exchange it immediately without opening.",
-      "Regift it when the giver isn't looking."
+      "Politely accept the cancellation and wish them well.",
+      "Assume they aren't interested and stop suggesting plans.",
+      "Gently ask if everything is okay or if they have something else going on.",
+      "Make a mental note to bring it up the next time you see them."
     ],
     "baseVotes": [
       410,
-      280,
-      155,
-      355
+      620,
+      385,
+      275
     ],
-    "verdict": "The crowd chose the polite deflection over honesty."
+    "verdict": "The split shows a preference for polite acceptance over probing for reasons."
   },
   "archive": [
+    {
+      "date": "2026-12-26",
+      "issueNumber": 49,
+      "dateLabel": "Dec 26",
+      "setups": [
+        {
+          "id": "2026-12-26-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "A manager tells a subordinate their quarterly report is \"ambitious\" during a performance review.",
+          "options": [
+            "Option A (plausible literal misread or distractor)",
+            "Option B (the true bone-dry subtext)",
+            "Option C (distractor)",
+            "Option D (distractor)"
+          ],
+          "answerIndex": 1,
+          "hint": "The praise comes with a subtle implication about resource constraints.",
+          "reaction": "It is a compliment wrapped in a spreadsheet."
+        },
+        {
+          "id": "2026-12-26-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
+          "options": [
+            "Option A (plausible literal misread or distractor)",
+            "Option B (the true bone-dry subtext)",
+            "Option C (distractor)",
+            "Option D (distractor)"
+          ],
+          "answerIndex": 2,
+          "hint": "The adverb does not actually signal an improvement in their state.",
+          "reaction": "The adverb is working overtime."
+        },
+        {
+          "id": "2026-12-26-s3",
+          "category": "REAL ESTATE SUBTEXT",
+          "setup": "A rental listing describes a studio apartment as \"Cozy, quaint, and full of character.\"",
+          "options": [
+            "Option A (plausible literal misread or distractor)",
+            "Option B (the true bone-dry subtext)",
+            "Option C (distractor)",
+            "Option D (distractor)"
+          ],
+          "answerIndex": 1,
+          "hint": "The adjectives serve as euphemisms for dimensions and wear.",
+          "reaction": "Character is often a euphemism for creaks."
+        },
+        {
+          "id": "2026-12-26-s4",
+          "category": "MENU LITERALISM",
+          "setup": "A café chalkboard announces \"Deconstructed Brioche Toast with Artisanal Dairy Reduction — Market Price.\"",
+          "options": [
+            "Option A (plausible literal misread or distractor)",
+            "Option B (the true bone-dry subtext)",
+            "Option C (distractor)",
+            "Option D (distractor)"
+          ],
+          "answerIndex": 3,
+          "hint": "The description promises more than the plate delivers.",
+          "reaction": "The toast is merely rearranged."
+        }
+      ],
+      "poll": {
+        "id": "2026-12-26-poll",
+        "question": "How do you handle receiving a gift you already own?",
+        "options": [
+          "Pretend it's a surprise and smile.",
+          "Politely mention you already have one.",
+          "Exchange it immediately without opening.",
+          "Regift it when the giver isn't looking."
+        ],
+        "baseVotes": [
+          410,
+          280,
+          155,
+          355
+        ],
+        "verdict": "The crowd chose the polite deflection over honesty."
+      }
+    },
     {
       "date": "2026-12-25",
       "issueNumber": 48,
@@ -556,86 +636,6 @@
           298
         ],
         "verdict": "A split that mirrors our varying tolerance for social ambiguity"
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "issueNumber": 42,
-      "dateLabel": "Dec 19",
-      "setups": [
-        {
-          "id": "2026-12-19-s1",
-          "category": "CORPORATE SUBTEXT",
-          "setup": "An email from HR announces a mandatory 'team-building retreat' next quarter.",
-          "options": [
-            "A voluntary weekend getaway to foster organic bonding",
-            "B mandatory off-site for compliance metrics review",
-            "C an optional lunch-and-learn session",
-            "D a casual Friday dress-down event"
-          ],
-          "answerIndex": 1,
-          "hint": "The memo usually arrives the same week as the budget freeze.",
-          "reaction": "Everyone smiles politely while checking their calendars for conflicts."
-        },
-        {
-          "id": "2026-12-19-s2",
-          "category": "DEADPAN WORDPLAY",
-          "setup": "A GPS recalculating route announces \"In 500 feet, make a legal U-turn.\"",
-          "options": [
-            "A the driver has missed the exit and must reverse",
-            "B the driver is approaching a one-way street the wrong way",
-            "C the driver is being instructed to perform a three-point turn",
-            "D the driver is being warned about upcoming construction"
-          ],
-          "answerIndex": 0,
-          "hint": "The most literal interpretation is rarely the intended one.",
-          "reaction": "The voice returns to calm monotony the moment the turn is complete."
-        },
-        {
-          "id": "2026-12-19-s3",
-          "category": "SOCIAL TRANSLATION",
-          "setup": "A text message reads: \"I'm fine, don't worry about me.\"",
-          "options": [
-            "A the sender is actually fine and reassuring the recipient",
-            "B the sender is silently panicking and seeking intervention",
-            "C the sender is about to log off for the night",
-            "D the sender is ordering takeout for one"
-          ],
-          "answerIndex": 1,
-          "hint": "Punctuation and capitalization rarely lie in digital distress.",
-          "reaction": "The recipient usually assumes the best and says nothing further."
-        },
-        {
-          "id": "2026-12-19-s4",
-          "category": "MENU LITERALISM",
-          "setup": "A brunch menu lists \"Free-Range Eggs: Laid This Morning.\"",
-          "options": [
-            "A the chef personally collects eggs at dawn for each order",
-            "B the eggs are from a local farm and very fresh",
-            "C the eggs are guaranteed to be organic and hormone-free",
-            "D the eggs are sourced from a neighboring coop"
-          ],
-          "answerIndex": 1,
-          "hint": "The phrasing implies a level of freshness most diners do not expect.",
-          "reaction": "The yolk holds its shape a fraction of a second longer than usual."
-        }
-      ],
-      "poll": {
-        "id": "2026-12-19-poll",
-        "question": "When a meeting runs over its scheduled end time, you:",
-        "options": [
-          " Politely wrap up the discussion regardless of topic completion",
-          " Wait silently, hoping the speaker concludes soon",
-          " Check your watch and subtly prepare to leave",
-          " Suggest a follow-up email to continue the conversation"
-        ],
-        "baseVotes": [
-          410,
-          280,
-          195,
-          315
-        ],
-        "verdict": "The room divided between those who value efficiency and those who value politeness."
       }
     }
   ]
