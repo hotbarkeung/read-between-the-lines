@@ -1,83 +1,163 @@
 {
-  "date": "2026-12-27",
-  "issueNumber": 50,
-  "dateLabel": "Dec 27",
+  "date": "2026-12-28",
+  "issueNumber": 51,
+  "dateLabel": "Dec 28",
   "setups": [
     {
-      "id": "2026-12-27-s1",
+      "id": "2026-12-28-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "A director tells a writer their script's pacing is \"organic\" during a table read.",
+      "setup": "A manager tells a subordinate their quarterly report is \"ambitious\" during a performance review.",
       "options": [
-        "The scene flows naturally and builds tension seamlessly.",
-        "The dialogue stalls whenever the protagonist isn't on screen.",
-        "The writer nailed the act breaks but struggled with the third act.",
-        "The reading ran five minutes under the target runtime."
-      ],
-      "answerIndex": 1,
-      "hint": "The compliment masks a structural flaw that would usually trigger a rewrite.",
-      "reaction": "A polite applause that hides the note about scene trimming."
-    },
-    {
-      "id": "2026-12-27-s2",
-      "category": "DEADPAN WORDPLAY",
-      "setup": "A GPS recalculating route announces \"In 500 feet, make a legal U-turn.\"",
-      "options": [
-        "The system suggests the most efficient route to the destination.",
-        "The voice politely requests a three-point turn at the next intersection.",
-        "The app detects heavy traffic and reroutes you around the block.",
-        "The software finally admits you missed the turn three exits ago."
+        "It is genuinely ambitious and challenging.",
+        "It is wildly unrealistic and impractical.",
+        "It is a template copy-pasted from last year.",
+        "It is actually quite conservative and safe."
       ],
       "answerIndex": 3,
-      "hint": "The phrasing implies a correction for a mistake already made.",
-      "reaction": "A sigh of resignation from the passenger seat."
+      "hint": "The compliment is a polite way to say the goals are easily achievable.",
+      "reaction": "A review that ends with \"on track for next quarter.\""
     },
     {
-      "id": "2026-12-27-s3",
+      "id": "2026-12-28-s2",
+      "category": "DEADPAN WORDPLAY",
+      "setup": "A weather app predicts \"liquid sunshine\" for the afternoon commute.",
+      "options": [
+        "It means rain is expected.",
+        "It is a poetic description for hail.",
+        "It forecasts a surprise snowstorm.",
+        "It indicates a sunny day with high humidity."
+      ],
+      "answerIndex": 0,
+      "hint": "The most literal interpretation is usually the correct one in these scenarios.",
+      "reaction": "The commute gets wetter."
+    },
+    {
+      "id": "2026-12-28-s3",
       "category": "SOCIAL TRANSLATION",
       "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
       "options": [
-        "They are genuinely interested in rescheduling soon.",
-        "They have a standing commitment but left the door slightly ajar.",
-        "They forgot about the plans and are avoiding the guilt.",
-        "They hope you will forget the plans entirely."
+        "They are genuinely busy and will circle back later.",
+        "They hope you will forget about the event.",
+        "They are waiting for a better offer to come up.",
+        "They simply lost your contact information."
       ],
       "answerIndex": 2,
-      "hint": "The ambiguity serves as a polite buffer against canceling directly.",
-      "reaction": "You find yourself checking your calendar for openings."
+      "hint": "The phrase \"maybe another time\" often masks a polite decline.",
+      "reaction": "The plan is quietly cancelled."
     },
     {
-      "id": "2026-12-27-s4",
+      "id": "2026-12-28-s4",
       "category": "REAL ESTATE SUBTEXT",
       "setup": "A rental listing boasts \"Charming original details throughout!\"",
       "options": [
-        "The unit features restored hardwood floors and crown molding.",
-        "The kitchen appliances are original to the 1970s build.",
-        "The bathroom has vintage fixtures that still function perfectly.",
-        "The landlord appreciates the architectural integrity of the building."
+        "The apartment has been meticulously restored.",
+        "The plumbing and electricity are brand new.",
+        "The walls are covered in original, peeling wallpaper.",
+        "The building was constructed last year."
       ],
-      "answerIndex": 1,
-      "hint": "The enthusiasm for originality often overlooks the age of the systems.",
-      "reaction": "A silent question about the wiring behind the walls."
+      "answerIndex": 2,
+      "hint": "Original details often implies a lack of modern updates.",
+      "reaction": "The charm is mostly historical."
     }
   ],
   "poll": {
-    "id": "2026-12-27-poll",
-    "question": "How do you handle a friend who cancels plans last-minute without offering a new date?",
+    "id": "2026-12-28-poll",
+    "question": "How do you handle a holiday party where you don't know many people?",
     "options": [
-      "Politely accept the cancellation and wish them well.",
-      "Assume they aren't interested and stop suggesting plans.",
-      "Gently ask if everything is okay or if they have something else going on.",
-      "Make a mental note to bring it up the next time you see them."
+      "Stick to the food table the whole time.",
+      "Find the host and offer to help with cleanup.",
+      "Mingle briefly then leave early.",
+      "Stand in the corner and people-watch."
     ],
     "baseVotes": [
+      280,
       410,
-      620,
-      385,
-      275
+      155,
+      355
     ],
-    "verdict": "The split shows a preference for polite acceptance over probing for reasons."
+    "verdict": "The crowd was evenly split between socializing and escaping."
   },
   "archive": [
+    {
+      "date": "2026-12-27",
+      "issueNumber": 50,
+      "dateLabel": "Dec 27",
+      "setups": [
+        {
+          "id": "2026-12-27-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "A director tells a writer their script's pacing is \"organic\" during a table read.",
+          "options": [
+            "The scene flows naturally and builds tension seamlessly.",
+            "The dialogue stalls whenever the protagonist isn't on screen.",
+            "The writer nailed the act breaks but struggled with the third act.",
+            "The reading ran five minutes under the target runtime."
+          ],
+          "answerIndex": 1,
+          "hint": "The compliment masks a structural flaw that would usually trigger a rewrite.",
+          "reaction": "A polite applause that hides the note about scene trimming."
+        },
+        {
+          "id": "2026-12-27-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A GPS recalculating route announces \"In 500 feet, make a legal U-turn.\"",
+          "options": [
+            "The system suggests the most efficient route to the destination.",
+            "The voice politely requests a three-point turn at the next intersection.",
+            "The app detects heavy traffic and reroutes you around the block.",
+            "The software finally admits you missed the turn three exits ago."
+          ],
+          "answerIndex": 3,
+          "hint": "The phrasing implies a correction for a mistake already made.",
+          "reaction": "A sigh of resignation from the passenger seat."
+        },
+        {
+          "id": "2026-12-27-s3",
+          "category": "SOCIAL TRANSLATION",
+          "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
+          "options": [
+            "They are genuinely interested in rescheduling soon.",
+            "They have a standing commitment but left the door slightly ajar.",
+            "They forgot about the plans and are avoiding the guilt.",
+            "They hope you will forget the plans entirely."
+          ],
+          "answerIndex": 2,
+          "hint": "The ambiguity serves as a polite buffer against canceling directly.",
+          "reaction": "You find yourself checking your calendar for openings."
+        },
+        {
+          "id": "2026-12-27-s4",
+          "category": "REAL ESTATE SUBTEXT",
+          "setup": "A rental listing boasts \"Charming original details throughout!\"",
+          "options": [
+            "The unit features restored hardwood floors and crown molding.",
+            "The kitchen appliances are original to the 1970s build.",
+            "The bathroom has vintage fixtures that still function perfectly.",
+            "The landlord appreciates the architectural integrity of the building."
+          ],
+          "answerIndex": 1,
+          "hint": "The enthusiasm for originality often overlooks the age of the systems.",
+          "reaction": "A silent question about the wiring behind the walls."
+        }
+      ],
+      "poll": {
+        "id": "2026-12-27-poll",
+        "question": "How do you handle a friend who cancels plans last-minute without offering a new date?",
+        "options": [
+          "Politely accept the cancellation and wish them well.",
+          "Assume they aren't interested and stop suggesting plans.",
+          "Gently ask if everything is okay or if they have something else going on.",
+          "Make a mental note to bring it up the next time you see them."
+        ],
+        "baseVotes": [
+          410,
+          620,
+          385,
+          275
+        ],
+        "verdict": "The split shows a preference for polite acceptance over probing for reasons."
+      }
+    },
     {
       "date": "2026-12-26",
       "issueNumber": 49,
@@ -556,86 +636,6 @@
           375
         ],
         "verdict": "The majority chose to give space, proving we all value a good exit strategy."
-      }
-    },
-    {
-      "date": "2026-12-20",
-      "issueNumber": 43,
-      "dateLabel": "Dec 20",
-      "setups": [
-        {
-          "id": "2026-12-20-s1",
-          "category": "CORPORATE SUBTEXT",
-          "setup": "An all-hands meeting concludes with the CEO saying, \"We're all in this together, folks.\"",
-          "options": [
-            "A genuine expression of collective solidarity and shared purpose",
-            "A polite reminder to maintain composure during upcoming layoffs",
-            "An invitation to participate in the company's new wellness initiative",
-            "A request for volunteers for the holiday charity drive"
-          ],
-          "answerIndex": 1,
-          "hint": "The phrase often precedes unwelcome news delivered with a smile",
-          "reaction": "A familiar euphemism that softens the blow of bad tidings"
-        },
-        {
-          "id": "2026-12-20-s2",
-          "category": "DEADPAN WORDPLAY",
-          "setup": "A voicemail greeting states, \"You've reached the Johnsons. We're not in right now, so please leave a message.\"",
-          "options": [
-            "A literal description of the household's current absence",
-            "A passive-aggressive hint that callers should hang up and text instead",
-            "An invitation to call back during business hours for faster service",
-            "A special announcement for holiday hours and availability"
-          ],
-          "answerIndex": 1,
-          "hint": "The greeting subtly prioritizes written communication over phone tag",
-          "reaction": "A recorded message that speaks louder than the silence it leaves behind"
-        },
-        {
-          "id": "2026-12-20-s3",
-          "category": "SOCIAL TRANSLATION",
-          "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\"",
-          "options": [
-            "A sincere regret and open-ended invitation for future plans",
-            "A polite brush-off that signals a desire to end the conversation",
-            "A genuine offer to reschedule once their calendar clears",
-            "A request to pick a specific date and time immediately"
-          ],
-          "answerIndex": 1,
-          "hint": "The question mark after 'another time' often masks finality",
-          "reaction": "A common social dance that leaves both parties uncertain"
-        },
-        {
-          "id": "2026-12-20-s4",
-          "category": "REAL ESTATE SUBTEXT",
-          "setup": "A rental listing boasts \"Charming original details throughout!\"",
-          "options": [
-            "A celebration of well-preserved historic character and architecture",
-            "A euphemism for quirks the landlord prefers not to address directly",
-            "A guarantee of modern upgrades and contemporary finishes",
-            "A promise of recent renovations and move-in ready condition"
-          ],
-          "answerIndex": 1,
-          "hint": "The exclamation point often masks compromises hidden in plain sight",
-          "reaction": "A charming description that rarely tells the whole story"
-        }
-      ],
-      "poll": {
-        "id": "2026-12-20-poll",
-        "question": "How do you respond when someone says \"Let's catch up soon\" without setting a date?",
-        "options": [
-          "Send a specific date and time suggestion immediately",
-          "Reply with enthusiasm and wait for them to propose something",
-          "Assume it was polite conversation and move on",
-          "Gently ask when would work for them"
-        ],
-        "baseVotes": [
-          412,
-          685,
-          310,
-          298
-        ],
-        "verdict": "A split that mirrors our varying tolerance for social ambiguity"
       }
     }
   ]
