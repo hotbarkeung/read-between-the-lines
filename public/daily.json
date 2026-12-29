@@ -1,83 +1,163 @@
 {
-  "date": "2026-12-28",
-  "issueNumber": 51,
-  "dateLabel": "Dec 28",
+  "date": "2026-12-29",
+  "issueNumber": 52,
+  "dateLabel": "Dec 29",
   "setups": [
     {
-      "id": "2026-12-28-s1",
+      "id": "2026-12-29-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "A manager tells a subordinate their quarterly report is \"ambitious\" during a performance review.",
+      "setup": "A director tells a writer their script's pacing is \"organic\" during a table read.",
       "options": [
-        "It is genuinely ambitious and challenging.",
-        "It is wildly unrealistic and impractical.",
-        "It is a template copy-pasted from last year.",
-        "It is actually quite conservative and safe."
+        "The scene flows naturally and engagingly",
+        "The scene drags but uses fancy vocabulary to hide the boredom",
+        "The writer should adapt the script for a silent film format",
+        "The pacing needs more dramatic cliffhangers every five minutes"
       ],
-      "answerIndex": 3,
-      "hint": "The compliment is a polite way to say the goals are easily achievable.",
-      "reaction": "A review that ends with \"on track for next quarter.\""
+      "answerIndex": 1,
+      "hint": "It is rarely a compliment about actual flow.",
+      "reaction": "A predictable euphemism for sluggishness."
     },
     {
-      "id": "2026-12-28-s2",
+      "id": "2026-12-29-s2",
       "category": "DEADPAN WORDPLAY",
-      "setup": "A weather app predicts \"liquid sunshine\" for the afternoon commute.",
+      "setup": "A GPS recalculating route announces \"In 500 feet, make a legal U-turn.\"",
       "options": [
-        "It means rain is expected.",
-        "It is a poetic description for hail.",
-        "It forecasts a surprise snowstorm.",
-        "It indicates a sunny day with high humidity."
-      ],
-      "answerIndex": 0,
-      "hint": "The most literal interpretation is usually the correct one in these scenarios.",
-      "reaction": "The commute gets wetter."
-    },
-    {
-      "id": "2026-12-28-s3",
-      "category": "SOCIAL TRANSLATION",
-      "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
-      "options": [
-        "They are genuinely busy and will circle back later.",
-        "They hope you will forget about the event.",
-        "They are waiting for a better offer to come up.",
-        "They simply lost your contact information."
+        "The system is confirming the legality of the maneuver",
+        "The system has given up and is suggesting surrender",
+        "The system is testing your patience with passive-aggressive phrasing",
+        "The system has detected a one-way street and is confused"
       ],
       "answerIndex": 2,
-      "hint": "The phrase \"maybe another time\" often masks a polite decline.",
-      "reaction": "The plan is quietly cancelled."
+      "hint": "The tone implies reluctance more than guidance.",
+      "reaction": "A legal technicality to avoid admitting a mistake."
     },
     {
-      "id": "2026-12-28-s4",
+      "id": "2026-12-29-s3",
       "category": "REAL ESTATE SUBTEXT",
-      "setup": "A rental listing boasts \"Charming original details throughout!\"",
+      "setup": "A rental listing boasts \"Charming original details throughout!\".",
       "options": [
-        "The apartment has been meticulously restored.",
-        "The plumbing and electricity are brand new.",
-        "The walls are covered in original, peeling wallpaper.",
-        "The building was constructed last year."
+        "The property has been meticulously preserved from the era",
+        "The original details include knob-and-tube wiring and asbestos",
+        "The landlord is offering a history lesson with the rent",
+        "The original details are exclusively found in the basement"
       ],
-      "answerIndex": 2,
-      "hint": "Original details often implies a lack of modern updates.",
-      "reaction": "The charm is mostly historical."
+      "answerIndex": 1,
+      "hint": "Original details often signal aging infrastructure.",
+      "reaction": "A euphemism for the landlord avoiding repairs."
+    },
+    {
+      "id": "2026-12-29-s4",
+      "category": "SOCIAL TRANSLATION",
+      "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
+      "options": [
+        "They are genuinely okay and appreciative of the concern",
+        "They are bracing for a vent session that will never come",
+        "They have accepted a new identity as a calm person",
+        "They are eager to discuss the meeting's outcomes"
+      ],
+      "answerIndex": 1,
+      "hint": "The word 'actually' often signals a correction of assumed feelings.",
+      "reaction": "A polite shutdown of further inquiry."
     }
   ],
   "poll": {
-    "id": "2026-12-28-poll",
-    "question": "How do you handle a holiday party where you don't know many people?",
+    "id": "2026-12-29-poll",
+    "question": "One relatable, deadpan everyday social dilemma question",
     "options": [
-      "Stick to the food table the whole time.",
-      "Find the host and offer to help with cleanup.",
-      "Mingle briefly then leave early.",
-      "Stand in the corner and people-watch."
+      "Politely decline a work invitation to preserve your weekend",
+      "Attend the work event and suffer through small talk",
+      "Call in sick with a fabricated excuse",
+      "Arrive late and leave early to minimize exposure"
     ],
     "baseVotes": [
-      280,
       410,
-      155,
-      355
+      520,
+      180,
+      390
     ],
-    "verdict": "The crowd was evenly split between socializing and escaping."
+    "verdict": "The early leavers and decliners formed a silent majority."
   },
   "archive": [
+    {
+      "date": "2026-12-28",
+      "issueNumber": 51,
+      "dateLabel": "Dec 28",
+      "setups": [
+        {
+          "id": "2026-12-28-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "A manager tells a subordinate their quarterly report is \"ambitious\" during a performance review.",
+          "options": [
+            "It is genuinely ambitious and challenging.",
+            "It is wildly unrealistic and impractical.",
+            "It is a template copy-pasted from last year.",
+            "It is actually quite conservative and safe."
+          ],
+          "answerIndex": 3,
+          "hint": "The compliment is a polite way to say the goals are easily achievable.",
+          "reaction": "A review that ends with \"on track for next quarter.\""
+        },
+        {
+          "id": "2026-12-28-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A weather app predicts \"liquid sunshine\" for the afternoon commute.",
+          "options": [
+            "It means rain is expected.",
+            "It is a poetic description for hail.",
+            "It forecasts a surprise snowstorm.",
+            "It indicates a sunny day with high humidity."
+          ],
+          "answerIndex": 0,
+          "hint": "The most literal interpretation is usually the correct one in these scenarios.",
+          "reaction": "The commute gets wetter."
+        },
+        {
+          "id": "2026-12-28-s3",
+          "category": "SOCIAL TRANSLATION",
+          "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
+          "options": [
+            "They are genuinely busy and will circle back later.",
+            "They hope you will forget about the event.",
+            "They are waiting for a better offer to come up.",
+            "They simply lost your contact information."
+          ],
+          "answerIndex": 2,
+          "hint": "The phrase \"maybe another time\" often masks a polite decline.",
+          "reaction": "The plan is quietly cancelled."
+        },
+        {
+          "id": "2026-12-28-s4",
+          "category": "REAL ESTATE SUBTEXT",
+          "setup": "A rental listing boasts \"Charming original details throughout!\"",
+          "options": [
+            "The apartment has been meticulously restored.",
+            "The plumbing and electricity are brand new.",
+            "The walls are covered in original, peeling wallpaper.",
+            "The building was constructed last year."
+          ],
+          "answerIndex": 2,
+          "hint": "Original details often implies a lack of modern updates.",
+          "reaction": "The charm is mostly historical."
+        }
+      ],
+      "poll": {
+        "id": "2026-12-28-poll",
+        "question": "How do you handle a holiday party where you don't know many people?",
+        "options": [
+          "Stick to the food table the whole time.",
+          "Find the host and offer to help with cleanup.",
+          "Mingle briefly then leave early.",
+          "Stand in the corner and people-watch."
+        ],
+        "baseVotes": [
+          280,
+          410,
+          155,
+          355
+        ],
+        "verdict": "The crowd was evenly split between socializing and escaping."
+      }
+    },
     {
       "date": "2026-12-27",
       "issueNumber": 50,
@@ -556,86 +636,6 @@
           390
         ],
         "verdict": "The group splits between trusting the phrase and trusting their own eyes."
-      }
-    },
-    {
-      "date": "2026-12-21",
-      "issueNumber": 44,
-      "dateLabel": "Dec 21",
-      "setups": [
-        {
-          "id": "2026-12-21-s1",
-          "category": "CORPORATE SUBTEXT",
-          "setup": "A manager tells a subordinate their presentation was \"insightful\" while checking their smartwatch during the Q&A.",
-          "options": [
-            "The manager found the data particularly compelling and wants to discuss follow-up actions.",
-            "The manager is being polite but is already mentally checked out and thinking about lunch.",
-            "The manager is waiting for the subordinate to finish so they can present their own ideas.",
-            "The manager is taking notes on how to improve the presentation for next time."
-          ],
-          "answerIndex": 1,
-          "hint": "The speaker's body language betrays their true level of engagement.",
-          "reaction": "A polite applause follows, but the clock on the wall says it's break time."
-        },
-        {
-          "id": "2026-12-21-s2",
-          "category": "DEADPAN WORDPLAY",
-          "setup": "A coffee shop sign reads \"Espresso Yourself,\" but the barista hands you a cup of decaf without comment.",
-          "options": [
-            "The shop is encouraging customers to express their creativity through latte art.",
-            "The shop is subtly hinting that you need more energy to finish your workday.",
-            "The shop is out of regular coffee and is humorously renaming the decaf option.",
-            "The shop is running a promotion for their new line of poetry journals."
-          ],
-          "answerIndex": 2,
-          "hint": "The discrepancy between the pun and the actual product is the source of the humor.",
-          "reaction": "You thank them and leave, wondering if you need the sleep more than the caffeine."
-        },
-        {
-          "id": "2026-12-21-s3",
-          "category": "SOCIAL TRANSLATION",
-          "setup": "A friend posts on social media: \"Living my best life! 🌴🍹\" while tagged at a laundromat.",
-          "options": [
-            "They are actually on a luxurious beach vacation and the tag is a mistake.",
-            "They are humorously juxtaposing luxury with the mundane reality of chores.",
-            "They are advertising a new laundromat with a tropical theme.",
-            "They are selling a timeshare for a vacation home they don't own."
-          ],
-          "answerIndex": 1,
-          "hint": "The humor lies in the contrast between the aspirational post and the actual location.",
-          "reaction": "The comments section fills with jokes about 'glamorous' spin cycles."
-        },
-        {
-          "id": "2026-12-21-s4",
-          "category": "REAL ESTATE SUBTEXT",
-          "setup": "A landlord advertises a studio apartment as \"Cozy, quaint, and full of character!\".",
-          "options": [
-            "The apartment is genuinely a beautiful example of minimalist design.",
-            "The apartment is small, but the landlord is optimistic about the natural light.",
-            "The apartment has seen better days, and 'character' is code for 'needs renovation'.",
-            "The apartment is zoned for home businesses and has great potential."
-          ],
-          "answerIndex": 2,
-          "hint": "The word 'character' often masks the true condition of the space.",
-          "reaction": "You smile politely and wonder how you ever thought it was a good idea to live there."
-        }
-      ],
-      "poll": {
-        "id": "2026-12-21-poll",
-        "question": "How do you react when someone says 'I'm fine' but sounds anything but?",
-        "options": [
-          "Ask if they want to talk about it.",
-          "Give them space and check in later.",
-          "Make a joke to lighten the mood.",
-          "Assume they are okay and move on."
-        ],
-        "baseVotes": [
-          410,
-          620,
-          185,
-          375
-        ],
-        "verdict": "The majority chose to give space, proving we all value a good exit strategy."
       }
     }
   ]
