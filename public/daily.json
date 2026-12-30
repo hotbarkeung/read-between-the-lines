@@ -1,83 +1,163 @@
 {
-  "date": "2026-12-29",
-  "issueNumber": 52,
-  "dateLabel": "Dec 29",
+  "date": "2026-12-30",
+  "issueNumber": 53,
+  "dateLabel": "Dec 30",
   "setups": [
     {
-      "id": "2026-12-29-s1",
+      "id": "2026-12-30-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "A director tells a writer their script's pacing is \"organic\" during a table read.",
+      "setup": "A manager tells a subordinate their quarterly report is 'ambitious' during a performance review.",
       "options": [
-        "The scene flows naturally and engagingly",
-        "The scene drags but uses fancy vocabulary to hide the boredom",
-        "The writer should adapt the script for a silent film format",
-        "The pacing needs more dramatic cliffhangers every five minutes"
+        "The report exceeded all KPI targets and received company-wide acclaim.",
+        "The report barely met the minimum word count and relied heavily on clip art.",
+        "The report was actually a haiku about coffee breaks.",
+        "The report was written entirely in emoji."
       ],
       "answerIndex": 1,
-      "hint": "It is rarely a compliment about actual flow.",
-      "reaction": "A predictable euphemism for sluggishness."
+      "hint": "It involves a generous interpretation of 'meeting expectations'",
+      "reaction": "A promotion in the making, or a one-way ticket to the mailroom."
     },
     {
-      "id": "2026-12-29-s2",
+      "id": "2026-12-30-s2",
       "category": "DEADPAN WORDPLAY",
-      "setup": "A GPS recalculating route announces \"In 500 feet, make a legal U-turn.\"",
+      "setup": "A tech support agent tells a user, 'Have you tried turning it off and on again?'",
       "options": [
-        "The system is confirming the legality of the maneuver",
-        "The system has given up and is suggesting surrender",
-        "The system is testing your patience with passive-aggressive phrasing",
-        "The system has detected a one-way street and is confused"
+        "The user had already performed a hard reset three times.",
+        "The device was actually a toaster that only worked when shaken.",
+        "The user was actually asking for a friend who owns a brick.",
+        "The agent was testing if the user was a robot."
+      ],
+      "answerIndex": 0,
+      "hint": "The most common answer is usually the most frustrating one",
+      "reaction": "Silence is golden, especially when the tech support person leaves the room."
+    },
+    {
+      "id": "2026-12-30-s3",
+      "category": "SOCIAL TRANSLATION",
+      "setup": "A friend texts, 'Sorry, I can't make it tonight! Maybe another time?' but never suggests a specific date.",
+      "options": [
+        "They are secretly planning a surprise party for next month.",
+        "They are genuinely busy but value the friendship highly.",
+        "They are trying to let them down easy without burning bridges.",
+        "They have been abducted by a time-traveling squirrel."
       ],
       "answerIndex": 2,
-      "hint": "The tone implies reluctance more than guidance.",
-      "reaction": "A legal technicality to avoid admitting a mistake."
+      "hint": "It’s the polite fiction we tell ourselves to avoid awkwardness",
+      "reaction": "The friendship survives, but the calendar does not."
     },
     {
-      "id": "2026-12-29-s3",
-      "category": "REAL ESTATE SUBTEXT",
-      "setup": "A rental listing boasts \"Charming original details throughout!\".",
+      "id": "2026-12-30-s4",
+      "category": "MENU LITERALISM",
+      "setup": "A café chalkboard announces 'Deconstructed Brioche Toast with Artisanal Dairy Reduction — Market Price.'",
       "options": [
-        "The property has been meticulously preserved from the era",
-        "The original details include knob-and-tube wiring and asbestos",
-        "The landlord is offering a history lesson with the rent",
-        "The original details are exclusively found in the basement"
+        "The toast was actually a sculpture made of bread crumbs.",
+        "The 'reduction' was a single drop of milk from a contented cow.",
+        "The dish arrived served on a brick with a side of confusion.",
+        "The price was a secret known only to the barista and the building's landlord."
       ],
-      "answerIndex": 1,
-      "hint": "Original details often signal aging infrastructure.",
-      "reaction": "A euphemism for the landlord avoiding repairs."
-    },
-    {
-      "id": "2026-12-29-s4",
-      "category": "SOCIAL TRANSLATION",
-      "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
-      "options": [
-        "They are genuinely okay and appreciative of the concern",
-        "They are bracing for a vent session that will never come",
-        "They have accepted a new identity as a calm person",
-        "They are eager to discuss the meeting's outcomes"
-      ],
-      "answerIndex": 1,
-      "hint": "The word 'actually' often signals a correction of assumed feelings.",
-      "reaction": "A polite shutdown of further inquiry."
+      "answerIndex": 2,
+      "hint": "When the description outprices the actual portion size",
+      "reaction": "The menu is poetry; the check is prose."
     }
   ],
   "poll": {
-    "id": "2026-12-29-poll",
-    "question": "One relatable, deadpan everyday social dilemma question",
+    "id": "2026-12-30-poll",
+    "question": "How do you handle receiving a gift you already own?",
     "options": [
-      "Politely decline a work invitation to preserve your weekend",
-      "Attend the work event and suffer through small talk",
-      "Call in sick with a fabricated excuse",
-      "Arrive late and leave early to minimize exposure"
+      "Pretend it's a surprise and feign delight.",
+      " Politely mention you already have one, offering to exchange it.",
+      "Regift it immediately to the first person you see.",
+      "Hide it in the back of a closet and hope no one notices."
     ],
     "baseVotes": [
       410,
-      520,
-      180,
-      390
+      620,
+      185,
+      375
     ],
-    "verdict": "The early leavers and decliners formed a silent majority."
+    "verdict": "A close race between polite deception and honest transparency"
   },
   "archive": [
+    {
+      "date": "2026-12-29",
+      "issueNumber": 52,
+      "dateLabel": "Dec 29",
+      "setups": [
+        {
+          "id": "2026-12-29-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "A director tells a writer their script's pacing is \"organic\" during a table read.",
+          "options": [
+            "The scene flows naturally and engagingly",
+            "The scene drags but uses fancy vocabulary to hide the boredom",
+            "The writer should adapt the script for a silent film format",
+            "The pacing needs more dramatic cliffhangers every five minutes"
+          ],
+          "answerIndex": 1,
+          "hint": "It is rarely a compliment about actual flow.",
+          "reaction": "A predictable euphemism for sluggishness."
+        },
+        {
+          "id": "2026-12-29-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A GPS recalculating route announces \"In 500 feet, make a legal U-turn.\"",
+          "options": [
+            "The system is confirming the legality of the maneuver",
+            "The system has given up and is suggesting surrender",
+            "The system is testing your patience with passive-aggressive phrasing",
+            "The system has detected a one-way street and is confused"
+          ],
+          "answerIndex": 2,
+          "hint": "The tone implies reluctance more than guidance.",
+          "reaction": "A legal technicality to avoid admitting a mistake."
+        },
+        {
+          "id": "2026-12-29-s3",
+          "category": "REAL ESTATE SUBTEXT",
+          "setup": "A rental listing boasts \"Charming original details throughout!\".",
+          "options": [
+            "The property has been meticulously preserved from the era",
+            "The original details include knob-and-tube wiring and asbestos",
+            "The landlord is offering a history lesson with the rent",
+            "The original details are exclusively found in the basement"
+          ],
+          "answerIndex": 1,
+          "hint": "Original details often signal aging infrastructure.",
+          "reaction": "A euphemism for the landlord avoiding repairs."
+        },
+        {
+          "id": "2026-12-29-s4",
+          "category": "SOCIAL TRANSLATION",
+          "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
+          "options": [
+            "They are genuinely okay and appreciative of the concern",
+            "They are bracing for a vent session that will never come",
+            "They have accepted a new identity as a calm person",
+            "They are eager to discuss the meeting's outcomes"
+          ],
+          "answerIndex": 1,
+          "hint": "The word 'actually' often signals a correction of assumed feelings.",
+          "reaction": "A polite shutdown of further inquiry."
+        }
+      ],
+      "poll": {
+        "id": "2026-12-29-poll",
+        "question": "One relatable, deadpan everyday social dilemma question",
+        "options": [
+          "Politely decline a work invitation to preserve your weekend",
+          "Attend the work event and suffer through small talk",
+          "Call in sick with a fabricated excuse",
+          "Arrive late and leave early to minimize exposure"
+        ],
+        "baseVotes": [
+          410,
+          520,
+          180,
+          390
+        ],
+        "verdict": "The early leavers and decliners formed a silent majority."
+      }
+    },
     {
       "date": "2026-12-28",
       "issueNumber": 51,
@@ -556,86 +636,6 @@
           300
         ],
         "verdict": "The majority chose the strategic \"just long enough\" approach."
-      }
-    },
-    {
-      "date": "2026-12-22",
-      "issueNumber": 45,
-      "dateLabel": "Dec 22",
-      "setups": [
-        {
-          "id": "2026-12-22-s1",
-          "category": "CORPORATE SUBTEXT",
-          "setup": "A director says a film's rough cut is \"conceptually bold\" during a network notes session.",
-          "options": [
-            "The network exec actually wants to reshoot the entire third act.",
-            "The cut is daring and challenges conventional storytelling.",
-            "The director is being considered for an award.",
-            "The network wants to shorten the runtime for commercial reasons."
-          ],
-          "answerIndex": 0,
-          "hint": "The praise functions as a polite demand for major changes.",
-          "reaction": "A bold claim usually signals the opposite."
-        },
-        {
-          "id": "2026-12-22-s2",
-          "category": "DEADPAN WORDPLAY",
-          "setup": "A weather app predicts \"liquid sunshine\" for the afternoon commute.",
-          "options": [
-            "A poetic way to describe a light drizzle.",
-            "The app is broken and displaying code.",
-            "A forecast of actual rain showers.",
-            "A new extreme sport involving water balloons."
-          ],
-          "answerIndex": 2,
-          "hint": "Meteorologists rarely use culinary metaphors for drainage.",
-          "reaction": "The menu description is usually more honest."
-        },
-        {
-          "id": "2026-12-22-s3",
-          "category": "SOCIAL TRANSLATION",
-          "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
-          "options": [
-            "They are secretly delighted by the meeting's outcome.",
-            "They are masking genuine distress with politeness.",
-            "They have solved the meeting's central problem.",
-            "They are ready to leave for the day."
-          ],
-          "answerIndex": 1,
-          "hint": "The qualifier \"actually\" often precedes a correction of perception.",
-          "reaction": "Politeness is a frequent substitute for honesty."
-        },
-        {
-          "id": "2026-12-22-s4",
-          "category": "REAL ESTATE SUBTEXT",
-          "setup": "A listing describes a bathroom as having \"updated fixtures and abundant natural light.\"",
-          "options": [
-            "The bathroom is a modern spa sanctuary.",
-            "The fixtures are functional but dated, and the window faces a brick wall.",
-            "The property has won an architectural award.",
-            "The natural light is so abundant it powers the home."
-          ],
-          "answerIndex": 1,
-          "hint": "Abbreviated descriptions often omit the negatives.",
-          "reaction": "The fine print usually tells the real story."
-        }
-      ],
-      "poll": {
-        "id": "2026-12-22-poll",
-        "question": "How do you react when someone says \"I'm fine\" after you've clearly seen them stressed?",
-        "options": [
-          "I believe them immediately.",
-          "I offer to help, assuming they'll say no.",
-          "I back off and give them space.",
-          "I make a mental note to check in later."
-        ],
-        "baseVotes": [
-          280,
-          520,
-          310,
-          390
-        ],
-        "verdict": "The group splits between trusting the phrase and trusting their own eyes."
       }
     }
   ]
