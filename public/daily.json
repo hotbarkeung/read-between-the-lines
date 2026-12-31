@@ -1,83 +1,163 @@
 {
-  "date": "2026-12-30",
-  "issueNumber": 53,
-  "dateLabel": "Dec 30",
+  "date": "2026-12-31",
+  "issueNumber": 54,
+  "dateLabel": "Dec 31",
   "setups": [
     {
-      "id": "2026-12-30-s1",
+      "id": "2026-12-31-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "A manager tells a subordinate their quarterly report is 'ambitious' during a performance review.",
+      "setup": "A senior manager tells a junior employee their quarterly report is \"ambitious\" during a performance review.",
       "options": [
-        "The report exceeded all KPI targets and received company-wide acclaim.",
-        "The report barely met the minimum word count and relied heavily on clip art.",
-        "The report was actually a haiku about coffee breaks.",
-        "The report was written entirely in emoji."
+        "It is a genuine compliment on the report's creativity.",
+        "It is a polite code word for \"unrealistic and insufficient.\"",
+        "It means the employee exceeded all expectations.",
+        "It indicates the report will be published ahead of schedule."
       ],
       "answerIndex": 1,
-      "hint": "It involves a generous interpretation of 'meeting expectations'",
-      "reaction": "A promotion in the making, or a one-way ticket to the mailroom."
+      "hint": "The manager's tone suggests skepticism rather than praise.",
+      "reaction": "The junior employee smiles politely while wondering if they should update their resume."
     },
     {
-      "id": "2026-12-30-s2",
+      "id": "2026-12-31-s2",
       "category": "DEADPAN WORDPLAY",
-      "setup": "A tech support agent tells a user, 'Have you tried turning it off and on again?'",
+      "setup": "A GPS recalculating route announces, \"In 500 feet, make a legal U-turn.\"",
       "options": [
-        "The user had already performed a hard reset three times.",
-        "The device was actually a toaster that only worked when shaken.",
-        "The user was actually asking for a friend who owns a brick.",
-        "The agent was testing if the user was a robot."
+        "The GPS is suggesting a scenic detour for the driver.",
+        "The GPS is frustrated by the driver's missed turn.",
+        "The GPS is quoting traffic law for the driver's benefit.",
+        "The GPS is offering to find a nearby coffee shop."
       ],
-      "answerIndex": 0,
-      "hint": "The most common answer is usually the most frustrating one",
-      "reaction": "Silence is golden, especially when the tech support person leaves the room."
+      "answerIndex": 1,
+      "hint": "The tone implies the driver has made an error.",
+      "reaction": "Drivers often sigh audibly before reluctantly obeying the instruction."
     },
     {
-      "id": "2026-12-30-s3",
+      "id": "2026-12-31-s3",
       "category": "SOCIAL TRANSLATION",
-      "setup": "A friend texts, 'Sorry, I can't make it tonight! Maybe another time?' but never suggests a specific date.",
+      "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
       "options": [
-        "They are secretly planning a surprise party for next month.",
-        "They are genuinely busy but value the friendship highly.",
-        "They are trying to let them down easy without burning bridges.",
-        "They have been abducted by a time-traveling squirrel."
+        "They are genuinely busy and will follow up later.",
+        "They are politely ending the interaction without commitment.",
+        "They are waiting for the other person to propose a time.",
+        "They have forgotten the plans entirely."
       ],
-      "answerIndex": 2,
-      "hint": "It’s the polite fiction we tell ourselves to avoid awkwardness",
-      "reaction": "The friendship survives, but the calendar does not."
+      "answerIndex": 1,
+      "hint": "The lack of a proposed alternative is the key detail.",
+      "reaction": "The recipient is left checking their own calendar for clues."
     },
     {
-      "id": "2026-12-30-s4",
-      "category": "MENU LITERALISM",
-      "setup": "A café chalkboard announces 'Deconstructed Brioche Toast with Artisanal Dairy Reduction — Market Price.'",
+      "id": "2026-12-31-s4",
+      "category": "REAL ESTATE SUBTEXT",
+      "setup": "A rental listing boasts \"Charming original details throughout!\".",
       "options": [
-        "The toast was actually a sculpture made of bread crumbs.",
-        "The 'reduction' was a single drop of milk from a contented cow.",
-        "The dish arrived served on a brick with a side of confusion.",
-        "The price was a secret known only to the barista and the building's landlord."
+        "The apartment has been meticulously restored to its former glory.",
+        "The landlord is highlighting outdated features as positives.",
+        "The building is a historical landmark with preserved architecture.",
+        "The previous tenant left the decor untouched."
       ],
-      "answerIndex": 2,
-      "hint": "When the description outprices the actual portion size",
-      "reaction": "The menu is poetry; the check is prose."
+      "answerIndex": 1,
+      "hint": "The word 'charming' often masks significant wear.",
+      "reaction": "Prospective tenants often inspect the walls for signs of the original details."
     }
   ],
   "poll": {
-    "id": "2026-12-30-poll",
-    "question": "How do you handle receiving a gift you already own?",
+    "id": "2026-12-31-poll",
+    "question": "How do you handle the last-minute request to stay late on New Year's Eve?",
     "options": [
-      "Pretend it's a surprise and feign delight.",
-      " Politely mention you already have one, offering to exchange it.",
-      "Regift it immediately to the first person you see.",
-      "Hide it in the back of a closet and hope no one notices."
+      " politely decline and leave on time.",
+      " agree to help if it's quick and easy.",
+      " ask if it can wait until after the holiday.",
+      " stay late and start the new year at the office."
     ],
     "baseVotes": [
-      410,
-      620,
-      185,
-      375
+      420,
+      580,
+      310,
+      290
     ],
-    "verdict": "A close race between polite deception and honest transparency"
+    "verdict": "Readers were nearly split between protecting their evening and being helpful."
   },
   "archive": [
+    {
+      "date": "2026-12-30",
+      "issueNumber": 53,
+      "dateLabel": "Dec 30",
+      "setups": [
+        {
+          "id": "2026-12-30-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "A manager tells a subordinate their quarterly report is 'ambitious' during a performance review.",
+          "options": [
+            "The report exceeded all KPI targets and received company-wide acclaim.",
+            "The report barely met the minimum word count and relied heavily on clip art.",
+            "The report was actually a haiku about coffee breaks.",
+            "The report was written entirely in emoji."
+          ],
+          "answerIndex": 1,
+          "hint": "It involves a generous interpretation of 'meeting expectations'",
+          "reaction": "A promotion in the making, or a one-way ticket to the mailroom."
+        },
+        {
+          "id": "2026-12-30-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A tech support agent tells a user, 'Have you tried turning it off and on again?'",
+          "options": [
+            "The user had already performed a hard reset three times.",
+            "The device was actually a toaster that only worked when shaken.",
+            "The user was actually asking for a friend who owns a brick.",
+            "The agent was testing if the user was a robot."
+          ],
+          "answerIndex": 0,
+          "hint": "The most common answer is usually the most frustrating one",
+          "reaction": "Silence is golden, especially when the tech support person leaves the room."
+        },
+        {
+          "id": "2026-12-30-s3",
+          "category": "SOCIAL TRANSLATION",
+          "setup": "A friend texts, 'Sorry, I can't make it tonight! Maybe another time?' but never suggests a specific date.",
+          "options": [
+            "They are secretly planning a surprise party for next month.",
+            "They are genuinely busy but value the friendship highly.",
+            "They are trying to let them down easy without burning bridges.",
+            "They have been abducted by a time-traveling squirrel."
+          ],
+          "answerIndex": 2,
+          "hint": "It’s the polite fiction we tell ourselves to avoid awkwardness",
+          "reaction": "The friendship survives, but the calendar does not."
+        },
+        {
+          "id": "2026-12-30-s4",
+          "category": "MENU LITERALISM",
+          "setup": "A café chalkboard announces 'Deconstructed Brioche Toast with Artisanal Dairy Reduction — Market Price.'",
+          "options": [
+            "The toast was actually a sculpture made of bread crumbs.",
+            "The 'reduction' was a single drop of milk from a contented cow.",
+            "The dish arrived served on a brick with a side of confusion.",
+            "The price was a secret known only to the barista and the building's landlord."
+          ],
+          "answerIndex": 2,
+          "hint": "When the description outprices the actual portion size",
+          "reaction": "The menu is poetry; the check is prose."
+        }
+      ],
+      "poll": {
+        "id": "2026-12-30-poll",
+        "question": "How do you handle receiving a gift you already own?",
+        "options": [
+          "Pretend it's a surprise and feign delight.",
+          " Politely mention you already have one, offering to exchange it.",
+          "Regift it immediately to the first person you see.",
+          "Hide it in the back of a closet and hope no one notices."
+        ],
+        "baseVotes": [
+          410,
+          620,
+          185,
+          375
+        ],
+        "verdict": "A close race between polite deception and honest transparency"
+      }
+    },
     {
       "date": "2026-12-29",
       "issueNumber": 52,
@@ -556,86 +636,6 @@
           250
         ],
         "verdict": "A near-even split between polite refusal and pure obligation."
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "issueNumber": 46,
-      "dateLabel": "Dec 23",
-      "setups": [
-        {
-          "id": "2026-12-23-s1",
-          "category": "CORPORATE SUBTEXT",
-          "setup": "A senior manager tells a junior employee their quarterly report is \"ambitious\" during a performance review.",
-          "options": [
-            "The report exceeded all KPI targets and warranted praise.",
-            "The manager is subtly signaling that the report needs a complete overhaul.",
-            "The employee received a bonus for ambition alone.",
-            "The report was automatically generated by AI."
-          ],
-          "answerIndex": 1,
-          "hint": "The praise is a polite way to ask for revisions without saying the word \"rework.\"",
-          "reaction": "A review that ends with \"let's circle back\" usually means the feedback is pending."
-        },
-        {
-          "id": "2026-12-23-s2",
-          "category": "DEADPAN WORDPLAY",
-          "setup": "A tech support agent tells a user, \"Have you tried turning it off and on again?\"",
-          "options": [
-            "The user had already tried this five times.",
-            "The agent is required by protocol to ask this first.",
-            "The device magically fixed itself at that moment.",
-            "The user is actually a robot and doesn't mind."
-          ],
-          "answerIndex": 1,
-          "hint": "The question is a ritualistic formality rather than a genuine diagnostic step.",
-          "reaction": "The solution often arrives right after the agent stops talking."
-        },
-        {
-          "id": "2026-12-23-s3",
-          "category": "SOCIAL TRANSLATION",
-          "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
-          "options": [
-            "They are genuinely hoping to reschedule soon.",
-            "They are politely ending the plans without an awkward rejection.",
-            "They forgot their calendar and need a reminder.",
-            "They are waiting for a better offer to come up."
-          ],
-          "answerIndex": 1,
-          "hint": "The phrase \"maybe another time\" often serves as a gentle close to the invitation.",
-          "reaction": "The next message usually arrives months later, if at all."
-        },
-        {
-          "id": "2026-12-23-s4",
-          "category": "REAL ESTATE SUBTEXT",
-          "setup": "A rental listing describes a studio apartment as \"Cozy, quaint, and full of character.\"",
-          "options": [
-            "The apartment is spacious and modern.",
-            "The space is small, possibly with quirky layout issues.",
-            "The previous tenant left a lot of character behind.",
-            "The landlord is offering a character-building workshop."
-          ],
-          "answerIndex": 1,
-          "hint": "The adjectives are often used to downplay limited square footage.",
-          "reaction": "Character is frequently a euphemism for idiosyncratic plumbing."
-        }
-      ],
-      "poll": {
-        "id": "2026-12-23-poll",
-        "question": "How do you handle a \"mandatory\" holiday work event?",
-        "options": [
-          "Attend gladly, it's a chance to network.",
-          "Show up just long enough to be polite.",
-          "Call in sick with a creative excuse.",
-          "Work from home and pretend it doesn't exist."
-        ],
-        "baseVotes": [
-          410,
-          980,
-          210,
-          300
-        ],
-        "verdict": "The majority chose the strategic \"just long enough\" approach."
       }
     }
   ]
