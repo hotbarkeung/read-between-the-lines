@@ -1,83 +1,163 @@
 {
-  "date": "2026-12-31",
-  "issueNumber": 54,
-  "dateLabel": "Dec 31",
+  "date": "2027-01-01",
+  "issueNumber": 55,
+  "dateLabel": "Jan 1",
   "setups": [
     {
-      "id": "2026-12-31-s1",
+      "id": "2027-01-01-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "A senior manager tells a junior employee their quarterly report is \"ambitious\" during a performance review.",
+      "setup": "A director tells a writer their script's pacing is \"organic\" during a table read.",
       "options": [
-        "It is a genuine compliment on the report's creativity.",
-        "It is a polite code word for \"unrealistic and insufficient.\"",
-        "It means the employee exceeded all expectations.",
-        "It indicates the report will be published ahead of schedule."
+        "The scene moves at a natural, engaging rhythm.",
+        "The dialogue stalls, but nobody wants to say it's boring.",
+        "The plot accelerates toward the climax.",
+        "The writer nods enthusiastically."
       ],
       "answerIndex": 1,
-      "hint": "The manager's tone suggests skepticism rather than praise.",
-      "reaction": "The junior employee smiles politely while wondering if they should update their resume."
+      "hint": "The praise masks a criticism of sluggish momentum.",
+      "reaction": "A polite applause hides the scribbling of notes."
     },
     {
-      "id": "2026-12-31-s2",
+      "id": "2027-01-01-s2",
       "category": "DEADPAN WORDPLAY",
       "setup": "A GPS recalculating route announces, \"In 500 feet, make a legal U-turn.\"",
       "options": [
-        "The GPS is suggesting a scenic detour for the driver.",
-        "The GPS is frustrated by the driver's missed turn.",
-        "The GPS is quoting traffic law for the driver's benefit.",
-        "The GPS is offering to find a nearby coffee shop."
+        "The driver immediately executes a three-point turn.",
+        "The driver sighs, realizing the destination is far off course.",
+        "The GPS requests a pit stop for snacks.",
+        "The passenger applauds the precision."
       ],
       "answerIndex": 1,
-      "hint": "The tone implies the driver has made an error.",
-      "reaction": "Drivers often sigh audibly before reluctantly obeying the instruction."
+      "hint": "The instruction highlights a navigation error.",
+      "reaction": "The silence that follows is telling."
     },
     {
-      "id": "2026-12-31-s3",
+      "id": "2027-01-01-s3",
       "category": "SOCIAL TRANSLATION",
-      "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
+      "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
       "options": [
-        "They are genuinely busy and will follow up later.",
-        "They are politely ending the interaction without commitment.",
-        "They are waiting for the other person to propose a time.",
-        "They have forgotten the plans entirely."
+        "They are genuinely unfazed and ready to work.",
+        "They are masking exhaustion with politeness.",
+        "They want to leave the office immediately.",
+        "They are excited to discuss the meeting details."
       ],
       "answerIndex": 1,
-      "hint": "The lack of a proposed alternative is the key detail.",
-      "reaction": "The recipient is left checking their own calendar for clues."
+      "hint": "The actual adverb does not match the emotional state.",
+      "reaction": "The smile doesn't reach the eyes."
     },
     {
-      "id": "2026-12-31-s4",
+      "id": "2027-01-01-s4",
       "category": "REAL ESTATE SUBTEXT",
-      "setup": "A rental listing boasts \"Charming original details throughout!\".",
+      "setup": "A rental listing describes a studio apartment as \"Cozy, quaint, and full of character.\"",
       "options": [
-        "The apartment has been meticulously restored to its former glory.",
-        "The landlord is highlighting outdated features as positives.",
-        "The building is a historical landmark with preserved architecture.",
-        "The previous tenant left the decor untouched."
+        "The space is surprisingly spacious and modern.",
+        "The apartment is small, outdated, and lacks storage.",
+        "The unit has a large garden and a view.",
+        "The decor is minimalist and high-end."
       ],
       "answerIndex": 1,
-      "hint": "The word 'charming' often masks significant wear.",
-      "reaction": "Prospective tenants often inspect the walls for signs of the original details."
+      "hint": "The adjectives describe the size and age of the unit.",
+      "reaction": "The closet remains disappointingly small."
     }
   ],
   "poll": {
-    "id": "2026-12-31-poll",
-    "question": "How do you handle the last-minute request to stay late on New Year's Eve?",
+    "id": "2027-01-01-poll",
+    "question": "One relatable, deadpan everyday social dilemma question",
     "options": [
-      " politely decline and leave on time.",
-      " agree to help if it's quick and easy.",
-      " ask if it can wait until after the holiday.",
-      " stay late and start the new year at the office."
+      "Reply \"Happy New Year!\" first thing in the morning.",
+      "Wait until noon to send your greeting.",
+      "Send a generic group text to everyone.",
+      "Ignore the holiday entirely."
     ],
     "baseVotes": [
-      420,
-      580,
-      310,
-      290
+      410,
+      380,
+      150,
+      60
     ],
-    "verdict": "Readers were nearly split between protecting their evening and being helpful."
+    "verdict": "The early birds win, but the latecomers avoid the spam."
   },
   "archive": [
+    {
+      "date": "2026-12-31",
+      "issueNumber": 54,
+      "dateLabel": "Dec 31",
+      "setups": [
+        {
+          "id": "2026-12-31-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "A senior manager tells a junior employee their quarterly report is \"ambitious\" during a performance review.",
+          "options": [
+            "It is a genuine compliment on the report's creativity.",
+            "It is a polite code word for \"unrealistic and insufficient.\"",
+            "It means the employee exceeded all expectations.",
+            "It indicates the report will be published ahead of schedule."
+          ],
+          "answerIndex": 1,
+          "hint": "The manager's tone suggests skepticism rather than praise.",
+          "reaction": "The junior employee smiles politely while wondering if they should update their resume."
+        },
+        {
+          "id": "2026-12-31-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A GPS recalculating route announces, \"In 500 feet, make a legal U-turn.\"",
+          "options": [
+            "The GPS is suggesting a scenic detour for the driver.",
+            "The GPS is frustrated by the driver's missed turn.",
+            "The GPS is quoting traffic law for the driver's benefit.",
+            "The GPS is offering to find a nearby coffee shop."
+          ],
+          "answerIndex": 1,
+          "hint": "The tone implies the driver has made an error.",
+          "reaction": "Drivers often sigh audibly before reluctantly obeying the instruction."
+        },
+        {
+          "id": "2026-12-31-s3",
+          "category": "SOCIAL TRANSLATION",
+          "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
+          "options": [
+            "They are genuinely busy and will follow up later.",
+            "They are politely ending the interaction without commitment.",
+            "They are waiting for the other person to propose a time.",
+            "They have forgotten the plans entirely."
+          ],
+          "answerIndex": 1,
+          "hint": "The lack of a proposed alternative is the key detail.",
+          "reaction": "The recipient is left checking their own calendar for clues."
+        },
+        {
+          "id": "2026-12-31-s4",
+          "category": "REAL ESTATE SUBTEXT",
+          "setup": "A rental listing boasts \"Charming original details throughout!\".",
+          "options": [
+            "The apartment has been meticulously restored to its former glory.",
+            "The landlord is highlighting outdated features as positives.",
+            "The building is a historical landmark with preserved architecture.",
+            "The previous tenant left the decor untouched."
+          ],
+          "answerIndex": 1,
+          "hint": "The word 'charming' often masks significant wear.",
+          "reaction": "Prospective tenants often inspect the walls for signs of the original details."
+        }
+      ],
+      "poll": {
+        "id": "2026-12-31-poll",
+        "question": "How do you handle the last-minute request to stay late on New Year's Eve?",
+        "options": [
+          " politely decline and leave on time.",
+          " agree to help if it's quick and easy.",
+          " ask if it can wait until after the holiday.",
+          " stay late and start the new year at the office."
+        ],
+        "baseVotes": [
+          420,
+          580,
+          310,
+          290
+        ],
+        "verdict": "Readers were nearly split between protecting their evening and being helpful."
+      }
+    },
     {
       "date": "2026-12-30",
       "issueNumber": 53,
@@ -556,86 +636,6 @@
           345
         ],
         "verdict": "The majority chose minimal participation to navigate the social obligation."
-      }
-    },
-    {
-      "date": "2026-12-24",
-      "issueNumber": 47,
-      "dateLabel": "Dec 24",
-      "setups": [
-        {
-          "id": "2026-12-24-s1",
-          "category": "CORPORATE SUBTEXT",
-          "setup": "A director says a film's rough cut is \"conceptually bold\" during a network notes session.",
-          "options": [
-            "The director is genuinely impressed by the avant-garde editing choices.",
-            "The network exec is demanding the film adhere to standard three-act structure and safe pacing.",
-            "The rough cut is actually a standard industry competency check.",
-            "The director is secretly pleased with the unconventional narrative structure."
-          ],
-          "answerIndex": 1,
-          "hint": "The praise masks a demand for conventional structure.",
-          "reaction": "A bold claim often signals a request for safer, familiar territory."
-        },
-        {
-          "id": "2026-12-24-s2",
-          "category": "DEADPAN WORDPLAY",
-          "setup": "A weather app predicts \"liquid sunshine\" for the afternoon commute.",
-          "options": [
-            "Meteorologists have finally mastered the art of poetic precipitation description.",
-            "The forecast actually calls for a steady, gentle rain shower.",
-            "An unusual meteorological phenomenon of rain falling from a clear sky is expected.",
-            "The app is advertising a new line of liquid sunblock products."
-          ],
-          "answerIndex": 1,
-          "hint": "A euphemism for an expected rain shower.",
-          "reaction": "Poetic forecasts often precede an umbrella requirement."
-        },
-        {
-          "id": "2026-12-24-s3",
-          "category": "SOCIAL TRANSLATION",
-          "setup": "A friend texts, \"Sorry, I can't make it tonight! Maybe another time?\" but never suggests a specific date.",
-          "options": [
-            "The friend is genuinely open to rescheduling and will propose three specific dates soon.",
-            "The friend is politely declining and does not intend to reschedule the engagement.",
-            "The friend is busy but will definitely text within the next 48 hours to fix a time.",
-            "The friend is testing to see if you will insist on making plans."
-          ],
-          "answerIndex": 1,
-          "hint": "The open-ended question often signals a polite exit.",
-          "reaction": "The ambiguity leaves the door slightly ajar, but locked."
-        },
-        {
-          "id": "2026-12-24-s4",
-          "category": "REAL ESTATE SUBTEXT",
-          "setup": "A rental listing describes a studio apartment as \"Cozy, quaint, and full of character.\"",
-          "options": [
-            "The apartment is a spacious modern loft with high ceilings and premium finishes.",
-            "The apartment is small, potentially outdated, and lacks modern amenities.",
-            "The unit features unique architectural eccentricities and vintage charm.",
-            "The listing highlights a generous square footage and move-in ready condition."
-          ],
-          "answerIndex": 1,
-          "hint": "The descriptors often mask limited space and older infrastructure.",
-          "reaction": "Character is a polite stand-in for square footage."
-        }
-      ],
-      "poll": {
-        "id": "2026-12-24-poll",
-        "question": "How do you handle a holiday party invitation you’d rather decline?",
-        "options": [
-          " politely decline and offer an alternative date",
-          " politely decline without rescheduling",
-          " attend out of obligation",
-          " ghost the host"
-        ],
-        "baseVotes": [
-          410,
-          620,
-          380,
-          250
-        ],
-        "verdict": "A near-even split between polite refusal and pure obligation."
       }
     }
   ]
