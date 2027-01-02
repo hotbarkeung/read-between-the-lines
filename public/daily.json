@@ -1,83 +1,163 @@
 {
-  "date": "2027-01-01",
-  "issueNumber": 55,
-  "dateLabel": "Jan 1",
+  "date": "2027-01-02",
+  "issueNumber": 56,
+  "dateLabel": "Jan 2",
   "setups": [
     {
-      "id": "2027-01-01-s1",
+      "id": "2027-01-02-s1",
       "category": "CORPORATE SUBTEXT",
-      "setup": "A director tells a writer their script's pacing is \"organic\" during a table read.",
+      "setup": "A CEO ends the holiday party speech by saying, \"Thank you all for making this year another record-breaking success.\"",
       "options": [
-        "The scene moves at a natural, engaging rhythm.",
-        "The dialogue stalls, but nobody wants to say it's boring.",
-        "The plot accelerates toward the climax.",
-        "The writer nods enthusiastically."
+        "The company posted record profits despite employee burnout.",
+        "The board quietly replaced senior leadership this quarter.",
+        "The success was driven entirely by government subsidies.",
+        "The team exceeded quotas while taking zero sick days."
       ],
-      "answerIndex": 1,
-      "hint": "The praise masks a criticism of sluggish momentum.",
-      "reaction": "A polite applause hides the scribbling of notes."
+      "answerIndex": 0,
+      "hint": "The gratitude masks a bottom-line that looks good on paper.",
+      "reaction": "A record-breaking year is rarely what it seems."
     },
     {
-      "id": "2027-01-01-s2",
+      "id": "2027-01-02-s2",
       "category": "DEADPAN WORDPLAY",
-      "setup": "A GPS recalculating route announces, \"In 500 feet, make a legal U-turn.\"",
+      "setup": "A weather app predicts \"liquid sunshine\" for the afternoon commute.",
       "options": [
-        "The driver immediately executes a three-point turn.",
-        "The driver sighs, realizing the destination is far off course.",
-        "The GPS requests a pit stop for snacks.",
-        "The passenger applauds the precision."
+        "A poetic description of a light drizzle.",
+        "A technical term for fog mist.",
+        "A forecast of rain turned into a sales pitch for umbrellas.",
+        "An inside joke among meteorologists about phrasing."
       ],
-      "answerIndex": 1,
-      "hint": "The instruction highlights a navigation error.",
-      "reaction": "The silence that follows is telling."
+      "answerIndex": 2,
+      "hint": "The phrase is usually followed by a upsell.",
+      "reaction": "Weather speak rarely means what it says."
     },
     {
-      "id": "2027-01-01-s3",
+      "id": "2027-01-02-s3",
       "category": "SOCIAL TRANSLATION",
-      "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
+      "setup": "A relative texts, \"Hope you’re having a wonderful time!\" from a different time zone while you’re struggling with festive preparations.",
       "options": [
-        "They are genuinely unfazed and ready to work.",
-        "They are masking exhaustion with politeness.",
-        "They want to leave the office immediately.",
-        "They are excited to discuss the meeting details."
+        "They are genuinely excited for your plans.",
+        "They are reminding you they are unavailable to help.",
+        "They are envious of your schedule.",
+        "They are checking if you remembered their gift."
       ],
       "answerIndex": 1,
-      "hint": "The actual adverb does not match the emotional state.",
-      "reaction": "The smile doesn't reach the eyes."
+      "hint": "The message carries a subtle geographic boundary.",
+      "reaction": "Time zones often mark emotional distance, too."
     },
     {
-      "id": "2027-01-01-s4",
-      "category": "REAL ESTATE SUBTEXT",
-      "setup": "A rental listing describes a studio apartment as \"Cozy, quaint, and full of character.\"",
+      "id": "2027-01-02-s4",
+      "category": "MENU LITERALISM",
+      "setup": "A café chalkboard announces \"Deconstructed Brioche Toast with Artisanal Dairy Reduction — Market Price.\"",
       "options": [
-        "The space is surprisingly spacious and modern.",
-        "The apartment is small, outdated, and lacks storage.",
-        "The unit has a large garden and a view.",
-        "The decor is minimalist and high-end."
+        "A minimalist's dream breakfast interpretation.",
+        "A fancy way of saying toast with overpriced butter.",
+        "A new culinary trend involving toast architecture.",
+        "A misprint for a savory pastry dish."
       ],
       "answerIndex": 1,
-      "hint": "The adjectives describe the size and age of the unit.",
-      "reaction": "The closet remains disappointingly small."
+      "hint": "The description outprices the portion.",
+      "reaction": "Market price often means menu mystification."
     }
   ],
   "poll": {
-    "id": "2027-01-01-poll",
-    "question": "One relatable, deadpan everyday social dilemma question",
+    "id": "2027-01-02-poll",
+    "question": "How do you handle a holiday gathering where the menu doesn't match the main dish advertised?",
     "options": [
-      "Reply \"Happy New Year!\" first thing in the morning.",
-      "Wait until noon to send your greeting.",
-      "Send a generic group text to everyone.",
-      "Ignore the holiday entirely."
+      "Politely eat around the unexpected items.",
+      "Excuse myself to find food elsewhere.",
+      "Laugh it off and order a drink instead.",
+      "Complain to the host about the discrepancy."
     ],
     "baseVotes": [
-      410,
-      380,
-      150,
-      60
+      420,
+      580,
+      310,
+      290
     ],
-    "verdict": "The early birds win, but the latecomers avoid the spam."
+    "verdict": "The majority chose to roll with the culinary surprise."
   },
   "archive": [
+    {
+      "date": "2027-01-01",
+      "issueNumber": 55,
+      "dateLabel": "Jan 1",
+      "setups": [
+        {
+          "id": "2027-01-01-s1",
+          "category": "CORPORATE SUBTEXT",
+          "setup": "A director tells a writer their script's pacing is \"organic\" during a table read.",
+          "options": [
+            "The scene moves at a natural, engaging rhythm.",
+            "The dialogue stalls, but nobody wants to say it's boring.",
+            "The plot accelerates toward the climax.",
+            "The writer nods enthusiastically."
+          ],
+          "answerIndex": 1,
+          "hint": "The praise masks a criticism of sluggish momentum.",
+          "reaction": "A polite applause hides the scribbling of notes."
+        },
+        {
+          "id": "2027-01-01-s2",
+          "category": "DEADPAN WORDPLAY",
+          "setup": "A GPS recalculating route announces, \"In 500 feet, make a legal U-turn.\"",
+          "options": [
+            "The driver immediately executes a three-point turn.",
+            "The driver sighs, realizing the destination is far off course.",
+            "The GPS requests a pit stop for snacks.",
+            "The passenger applauds the precision."
+          ],
+          "answerIndex": 1,
+          "hint": "The instruction highlights a navigation error.",
+          "reaction": "The silence that follows is telling."
+        },
+        {
+          "id": "2027-01-01-s3",
+          "category": "SOCIAL TRANSLATION",
+          "setup": "A colleague replies \"I'm fine, actually\" after you ask if they are okay following a stressful meeting.",
+          "options": [
+            "They are genuinely unfazed and ready to work.",
+            "They are masking exhaustion with politeness.",
+            "They want to leave the office immediately.",
+            "They are excited to discuss the meeting details."
+          ],
+          "answerIndex": 1,
+          "hint": "The actual adverb does not match the emotional state.",
+          "reaction": "The smile doesn't reach the eyes."
+        },
+        {
+          "id": "2027-01-01-s4",
+          "category": "REAL ESTATE SUBTEXT",
+          "setup": "A rental listing describes a studio apartment as \"Cozy, quaint, and full of character.\"",
+          "options": [
+            "The space is surprisingly spacious and modern.",
+            "The apartment is small, outdated, and lacks storage.",
+            "The unit has a large garden and a view.",
+            "The decor is minimalist and high-end."
+          ],
+          "answerIndex": 1,
+          "hint": "The adjectives describe the size and age of the unit.",
+          "reaction": "The closet remains disappointingly small."
+        }
+      ],
+      "poll": {
+        "id": "2027-01-01-poll",
+        "question": "One relatable, deadpan everyday social dilemma question",
+        "options": [
+          "Reply \"Happy New Year!\" first thing in the morning.",
+          "Wait until noon to send your greeting.",
+          "Send a generic group text to everyone.",
+          "Ignore the holiday entirely."
+        ],
+        "baseVotes": [
+          410,
+          380,
+          150,
+          60
+        ],
+        "verdict": "The early birds win, but the latecomers avoid the spam."
+      }
+    },
     {
       "date": "2026-12-31",
       "issueNumber": 54,
@@ -556,86 +636,6 @@
           355
         ],
         "verdict": "The crowd chose the polite deflection over honesty."
-      }
-    },
-    {
-      "date": "2026-12-25",
-      "issueNumber": 48,
-      "dateLabel": "Dec 25",
-      "setups": [
-        {
-          "id": "2026-12-25-s1",
-          "category": "CORPORATE SUBTEXT",
-          "setup": "A CEO ends the holiday party speech by saying, \"Thank you all for making this year another record-breaking success.\"",
-          "options": [
-            "The company posted its highest annual profits to date.",
-            "The divisional bonuses are finally hitting target after a lean fiscal year.",
-            "The stock price barely budged despite market volatility.",
-            "The team survived another round of reorganization without quitting."
-          ],
-          "answerIndex": 3,
-          "hint": "The real sentiment is often about endurance rather than celebration.",
-          "reaction": "A record-breaking year is usually defined by what wasn't broken."
-        },
-        {
-          "id": "2026-12-25-s2",
-          "category": "DEADPAN WORDPLAY",
-          "setup": "A family member opens a gift and says, \"I’ve had my eye on this for years,\" while clearly looking puzzled.",
-          "options": [
-            "They actually secretly wanted this exact item for a long time.",
-            "They are being politely gracious about an impersonal gift.",
-            "They are overwhelmed by the thoughtful presentation.",
-            "They are comparing it to a much more expensive model."
-          ],
-          "answerIndex": 1,
-          "hint": "The phrase is often a social convention rather than a literal claim.",
-          "reaction": "Eye contact and gratitude rarely align with actual desire."
-        },
-        {
-          "id": "2026-12-25-s3",
-          "category": "SOCIAL TRANSLATION",
-          "setup": "A relative texts, \"Hope you’re having a wonderful time!\" from a different time zone while you’re struggling with festive preparations.",
-          "options": [
-            "They are genuinely excited for your celebration.",
-            "They are subtly reminding you to wrap up soon.",
-            "They are too far away to help with the logistics.",
-            "They are checking if you remembered their gift preferences."
-          ],
-          "answerIndex": 2,
-          "hint": "The distance often correlates with the lack of practical involvement.",
-          "reaction": "Time zones make for convenient emotional distance."
-        },
-        {
-          "id": "2026-12-25-s4",
-          "category": "MENU LITERALISM",
-          "setup": "A holiday menu lists \"Traditional Roasted Turkey with all the trimmings\" but the side dishes are all vegan.",
-          "options": [
-            "The main attraction has been replaced with a plant-based alternative.",
-            "The trimmings are secretly derived from mushroom extracts.",
-            "The description is accurate if you interpret \"trimmings\" as garnishes.",
-            "The kitchen is out of the traditional sides and improvising."
-          ],
-          "answerIndex": 3,
-          "hint": "The discrepancy is usually between the label and the reality.",
-          "reaction": "All the trimmings in the world don't change the main ingredient."
-        }
-      ],
-      "poll": {
-        "id": "2026-12-25-poll",
-        "question": "How do you handle the annual office holiday gift exchange?",
-        "options": [
-          "Participate eagerly and over-spend.",
-          "Participate minimally to avoid awkwardness.",
-          "Opt out completely to save time and money.",
-          "Organize a secret Santa to keep it fair."
-        ],
-        "baseVotes": [
-          420,
-          580,
-          155,
-          345
-        ],
-        "verdict": "The majority chose minimal participation to navigate the social obligation."
       }
     }
   ]
